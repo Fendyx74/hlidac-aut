@@ -3407,6 +3407,10 @@
   "https://auto.bazos.cz/inzerat/227051255/skoda-scala-16tdi-092020.php": {
    "cena": 230000,
    "videno": "2026-11-28"
+  },
+  "https://auto.bazos.cz/inzerat/227066571/skoda-scala-10-tsi-led.php": {
+   "cena": 219000,
+   "videno": "2026-11-28"
   }
  },
  "detaily": {
@@ -4780,9 +4784,9 @@
   }
  },
  "souhrn": {
-  "kontrola": "28.11.2026 16:25",
+  "kontrola": "29.11.2026 00:37",
   "vyhovuje": 84,
-  "nove": 2,
+  "nove": 0,
   "zlevnene": 0,
   "nejlevnejsi": 159999,
   "chyby": []

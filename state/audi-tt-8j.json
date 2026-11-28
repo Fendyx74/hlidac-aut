@@ -293,8 +293,8 @@
    "videno": "2026-11-28"
   },
   "https://www.autobazar.eu/detail/audi-tt-18-tfsi/Ami1osYhULs/": {
-   "cena": 171185,
-   "videno": "2026-11-24"
+   "cena": 171045,
+   "videno": "2026-11-28"
   },
   "https://auto.bazos.cz/inzerat/226027738/audi-tt-20-tfsi-147kw.php": {
    "cena": 172961,
@@ -948,10 +948,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "28.11.2026 16:27",
-  "vyhovuje": 48,
-  "nove": 2,
-  "zlevnene": 0,
+  "kontrola": "29.11.2026 00:39",
+  "vyhovuje": 47,
+  "nove": 0,
+  "zlevnene": 1,
   "nejlevnejsi": 152557,
   "chyby": []
  }

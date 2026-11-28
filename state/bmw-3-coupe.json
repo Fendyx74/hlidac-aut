@@ -477,7 +477,7 @@
    "videno": "2026-11-28"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IiRcZ.html": {
-   "cena": 229382,
+   "cena": 218714,
    "videno": "2026-11-28"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-OLX_ID6Ikakj.html": {
@@ -514,6 +514,10 @@
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IkSTJ.html": {
    "cena": 180444,
+   "videno": "2026-11-28"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IkUjy.html": {
+   "cena": 153098,
    "videno": "2026-11-28"
   }
  },
@@ -888,9 +892,9 @@
   }
  },
  "souhrn": {
-  "kontrola": "28.11.2026 16:26",
+  "kontrola": "29.11.2026 00:38",
   "vyhovuje": 45,
-  "nove": 2,
+  "nove": 1,
   "zlevnene": 1,
   "nejlevnejsi": 150000,
   "chyby": []
