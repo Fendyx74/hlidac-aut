@@ -149,7 +149,7 @@
    "videno": "2026-11-10"
   },
   "https://www.autobazar.eu/detail/skoda-rapid-12-tsi-110k-monte-carlo-81kw110hp-m6/AeBcmsEa0_-/": {
-   "cena": 207697,
+   "cena": 207485,
    "videno": "2026-11-30"
   },
   "https://auto.bazos.cz/inzerat/224696854/skoda-rapid-10-tsi-81kw-monte-carlo.php": {
@@ -242,6 +242,14 @@
   },
   "https://auto.bazos.cz/inzerat/226930116/skoda-rapid-spaceback-12-tsi-81-kw-monte-carlo.php": {
    "cena": 230000,
+   "videno": "2026-11-30"
+  },
+  "https://auto.bazos.cz/inzerat/227141931/skoda-rapid-10i-81kw-monte-carlo-panorama-led-svetla.php": {
+   "cena": 219000,
+   "videno": "2026-11-30"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/rapid/211539810": {
+   "cena": 219000,
    "videno": "2026-11-30"
   }
  },
@@ -570,10 +578,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "30.11.2026 01:00",
-  "vyhovuje": 16,
-  "nove": 0,
-  "zlevnene": 0,
+  "kontrola": "30.11.2026 19:59",
+  "vyhovuje": 17,
+  "nove": 1,
+  "zlevnene": 1,
   "nejlevnejsi": 150000,
   "chyby": []
  }

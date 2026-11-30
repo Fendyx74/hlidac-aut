@@ -209,7 +209,7 @@
    "videno": "2026-11-19"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IcEKn.html": {
-   "cena": 164040,
+   "cena": 163620,
    "videno": "2026-11-30"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IhG3W.html": {
@@ -221,7 +221,7 @@
    "videno": "2026-11-30"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ig6Zs.html": {
-   "cena": 174429,
+   "cena": 173982,
    "videno": "2026-11-30"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ijiv3.html": {
@@ -229,11 +229,11 @@
    "videno": "2026-11-27"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IjkK0.html": {
-   "cena": 166774,
+   "cena": 166347,
    "videno": "2026-11-30"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IhOh0.html": {
-   "cena": 174429,
+   "cena": 173982,
    "videno": "2026-11-30"
   },
   "https://auto.bazos.cz/inzerat/226182103/original-alu-kola-bmw-1-f40-2-gran-coupe-f44-2054518.php": {
@@ -289,7 +289,7 @@
    "videno": "2026-11-18"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6I3oqO.html": {
-   "cena": 218173,
+   "cena": 217614,
    "videno": "2026-11-30"
   },
   "https://auto.bazos.cz/inzerat/226246601/bmw-e82-123d-coupe.php": {
@@ -297,15 +297,15 @@
    "videno": "2026-11-30"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IjOX8.html": {
-   "cena": 185365,
+   "cena": 179436,
    "videno": "2026-11-30"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IjVAP.html": {
-   "cena": 163493,
+   "cena": 163074,
    "videno": "2026-11-30"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IgriD.html": {
-   "cena": 169508,
+   "cena": 169074,
    "videno": "2026-11-30"
   },
   "https://auto.bazos.cz/inzerat/226805386/bmw-e82-123d-150kw.php": {
@@ -537,14 +537,22 @@
    "kw": 150,
    "prevodovka": null,
    "videno": "2026-11-30"
+  },
+  "https://auto.bazos.cz/inzerat/227149000/bmw-120d-coupe-e82.php": {
+   "popis": "BMW 120d Coupé E82, motor 2.0 diesel o výkonu 130 kW, 6stupňový manuál.Auto je v novem colopolepu, vuz ma original 3x Mpaket + přední naraznik M1 look, original Mpaket dvourozmer  alu r18, nová STK. Z výbavy má bixenonové světlomety, M paket, Palubní počítač, Idrive, multifunkční M volant, tempomat, zadní parkovací senzory, dvouzónovou automatickou klimatizaci, sportovní sedačky, elektrická okna, elektricky nastavitelná zrcátka, hliníkové dekorační obložení a originální 18”kola BMW, AUX, navigaci. servis: relé žhavení nové, olej vč filtru motoru převodovce a diferenciálu, novy výškově stavitelný podvozek, abs kroužky na poloosách nove plus abs čidla. výměna možna: audi a6 c7, audi a7, audi a5 facelift, a jine...",
+   "rok": null,
+   "km": null,
+   "kw": 130,
+   "prevodovka": "manual",
+   "videno": "2026-11-30"
   }
  },
  "souhrn": {
-  "kontrola": "30.11.2026 01:01",
-  "vyhovuje": 15,
+  "kontrola": "30.11.2026 20:00",
+  "vyhovuje": 13,
   "nove": 0,
-  "zlevnene": 0,
-  "nejlevnejsi": 150370,
+  "zlevnene": 8,
+  "nejlevnejsi": 159000,
   "chyby": []
  }
 }
