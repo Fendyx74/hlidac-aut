@@ -209,7 +209,7 @@
    "videno": "2026-11-19"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IcEKn.html": {
-   "cena": 164700,
+   "cena": 164550,
    "videno": "2026-12-04"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IhG3W.html": {
@@ -221,7 +221,7 @@
    "videno": "2026-12-04"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ig6Zs.html": {
-   "cena": 175131,
+   "cena": 174971,
    "videno": "2026-12-04"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ijiv3.html": {
@@ -229,11 +229,11 @@
    "videno": "2026-11-27"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IjkK0.html": {
-   "cena": 167445,
+   "cena": 167292,
    "videno": "2026-12-04"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IhOh0.html": {
-   "cena": 175131,
+   "cena": 174971,
    "videno": "2026-12-04"
   },
   "https://auto.bazos.cz/inzerat/226182103/original-alu-kola-bmw-1-f40-2-gran-coupe-f44-2054518.php": {
@@ -289,7 +289,7 @@
    "videno": "2026-11-18"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6I3oqO.html": {
-   "cena": 219051,
+   "cena": 218851,
    "videno": "2026-12-04"
   },
   "https://auto.bazos.cz/inzerat/226246601/bmw-e82-123d-coupe.php": {
@@ -297,15 +297,15 @@
    "videno": "2026-12-04"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IjOX8.html": {
-   "cena": 180621,
+   "cena": 180456,
    "videno": "2026-12-04"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IjVAP.html": {
-   "cena": 164151,
+   "cena": 164001,
    "videno": "2026-12-04"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IgriD.html": {
-   "cena": 170190,
+   "cena": 170035,
    "videno": "2026-12-04"
   },
   "https://auto.bazos.cz/inzerat/226805386/bmw-e82-123d-150kw.php": {
@@ -317,15 +317,19 @@
    "videno": "2026-12-04"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IkAsS.html": {
-   "cena": 150975,
+   "cena": 150837,
    "videno": "2026-12-04"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ikzke.html": {
-   "cena": 159210,
+   "cena": 159065,
    "videno": "2026-12-04"
   },
   "https://auto.bazos.cz/inzerat/227231707/bmw-rada-1-coupe-120d-zimni-a-letni-sada-kol-servis.php": {
    "cena": 159000,
+   "videno": "2026-12-04"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IlGBv.html": {
+   "cena": 163453,
    "videno": "2026-12-04"
   }
  },
@@ -564,11 +568,11 @@
   }
  },
  "souhrn": {
-  "kontrola": "04.12.2026 08:20",
-  "vyhovuje": 16,
-  "nove": 0,
+  "kontrola": "04.12.2026 20:42",
+  "vyhovuje": 17,
+  "nove": 1,
   "zlevnene": 10,
-  "nejlevnejsi": 150975,
+  "nejlevnejsi": 150837,
   "chyby": []
  }
 }
