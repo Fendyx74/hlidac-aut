@@ -3515,6 +3515,10 @@
   "https://auto.bazos.cz/inzerat/227347977/skoda-scala-10-tsi-led.php": {
    "cena": 199000,
    "videno": "2026-12-05"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/scala/211575440": {
+   "cena": 230000,
+   "videno": "2026-12-05"
   }
  },
  "detaily": {
@@ -4960,10 +4964,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "05.12.2026 16:30",
-  "vyhovuje": 94,
-  "nove": 0,
-  "zlevnene": 1,
+  "kontrola": "06.12.2026 00:58",
+  "vyhovuje": 95,
+  "nove": 1,
+  "zlevnene": 0,
   "nejlevnejsi": 158600,
   "chyby": []
  }
