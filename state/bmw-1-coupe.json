@@ -1,29 +1,5 @@
 {
  "inzeraty": {
-  "https://auto.bazos.cz/inzerat/226173805/skoda-octavia-2.php": {
-   "cena": 20000,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/225989941/r18-5x112-zimni-kompletni-kola-bmw-g20-g21-g22-g23-g42-3.php": {
-   "cena": 29000,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/225933937/alu-kola-5x112-r18-p239.php": {
-   "cena": 27990,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/226172207/orig-bmw-5x112-styling-764m-20-pomerove.php": {
-   "cena": 32990,
-   "videno": "2026-11-09"
-  },
-  "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IiOOJ.html": {
-   "cena": 36114,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/226031733/m796-g42-g29-original-zimni-alu-kola-g20-g21-g22-g23-g42.php": {
-   "cena": 39000,
-   "videno": "2026-11-09"
-  },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IjrZk.html": {
    "cena": 44376,
    "videno": "2026-11-10"
@@ -55,10 +31,6 @@
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Iahqu.html": {
    "cena": 61017,
    "videno": "2026-11-10"
-  },
-  "https://auto.bazos.cz/inzerat/225918566/motor-z-f36-430i-b48b20a-rok-2018-najeto-20tis-km.php": {
-   "cena": 65000,
-   "videno": "2026-11-09"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IiZFn.html": {
    "cena": 66558,
@@ -104,14 +76,6 @@
    "cena": 105387,
    "videno": "2026-11-10"
   },
-  "https://auto.bazos.cz/inzerat/225913914/kompletni-motor-mini-cooper-20-16v-n47c20a.php": {
-   "cena": 109000,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/224447521/prodam-bmw-coupe.php": {
-   "cena": 110000,
-   "videno": "2026-11-09"
-  },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IiFCo.html": {
    "cena": 122034,
    "videno": "2026-11-10"
@@ -136,25 +100,9 @@
    "cena": 135346,
    "videno": "2026-11-10"
   },
-  "https://www.sbazar.cz/www.autobauer.estranky.cz/detail/234883263-bmw-e92coupe320d130kw-rv52008-stk-72028": {
-   "cena": 139000,
-   "videno": "2026-11-09"
-  },
-  "https://www.sbazar.cz/Martinek.Kricner/detail/234088962-bmw-e36-coupe-325i": {
-   "cena": 140000,
-   "videno": "2026-11-09"
-  },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6HYEPJ.html": {
    "cena": 138120,
    "videno": "2026-11-10"
-  },
-  "https://www.sbazar.cz/vendy71sony/detail/184718420-bmw-3-320d-x-drive-m-130-kw-177ps-r2009-4x4": {
-   "cena": 144999,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/226178477/bmw-220i-f22-coupe-2015-54000-km-n20.php": {
-   "cena": 145000,
-   "videno": "2026-11-09"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IezqF.html": {
    "cena": 149214,
@@ -175,14 +123,6 @@
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IhA3t.html": {
    "cena": 155092,
    "videno": "2026-11-13"
-  },
-  "https://auto.bazos.cz/inzerat/223844034/bmw-e92-coupe-320xd-lci-m-paket.php": {
-   "cena": 159000,
-   "videno": "2026-11-09"
-  },
-  "https://www.sbazar.cz/speedcb23/detail/234696435-bmw-rada-3-320i-coupe-facelift-android": {
-   "cena": 159000,
-   "videno": "2026-11-09"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ighaa.html": {
    "cena": 158025,
@@ -205,8 +145,8 @@
    "videno": "2026-11-19"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IcEKn.html": {
-   "cena": 164880,
-   "videno": "2026-12-09"
+   "cena": 164580,
+   "videno": "2026-12-10"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IhG3W.html": {
    "cena": 158025,
@@ -217,8 +157,8 @@
    "videno": "2026-12-04"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ig6Zs.html": {
-   "cena": 175322,
-   "videno": "2026-12-09"
+   "cena": 175003,
+   "videno": "2026-12-10"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ijiv3.html": {
    "cena": 152194,
@@ -229,20 +169,8 @@
    "videno": "2026-12-06"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IhOh0.html": {
-   "cena": 175322,
-   "videno": "2026-12-09"
-  },
-  "https://auto.bazos.cz/inzerat/226182103/original-alu-kola-bmw-1-f40-2-gran-coupe-f44-2054518.php": {
-   "cena": 22000,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/226197157/originalni-zimni-sada-bmw-8-styling-m727-v-rozmerech-8x19-et.php": {
-   "cena": 42000,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/226196608/bmw-e92-coupe-20-benzin.php": {
-   "cena": 94000,
-   "videno": "2026-11-09"
+   "cena": 175003,
+   "videno": "2026-12-10"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6I1ZDk.html": {
    "cena": 127026,
@@ -278,31 +206,31 @@
   },
   "https://auto.bazos.cz/inzerat/226245197/bmw-120d-coupe.php": {
    "cena": 195000,
-   "videno": "2026-12-09"
+   "videno": "2026-12-10"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IhRhE.html": {
    "cena": 199173,
    "videno": "2026-11-18"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6I3oqO.html": {
-   "cena": 219290,
-   "videno": "2026-12-09"
+   "cena": 218891,
+   "videno": "2026-12-10"
   },
   "https://auto.bazos.cz/inzerat/226246601/bmw-e82-123d-coupe.php": {
    "cena": 230000,
-   "videno": "2026-12-09"
+   "videno": "2026-12-10"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IjOX8.html": {
-   "cena": 175322,
-   "videno": "2026-12-09"
+   "cena": 175003,
+   "videno": "2026-12-10"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IjVAP.html": {
-   "cena": 164330,
-   "videno": "2026-12-09"
+   "cena": 164031,
+   "videno": "2026-12-10"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IgriD.html": {
-   "cena": 170376,
-   "videno": "2026-12-09"
+   "cena": 170066,
+   "videno": "2026-12-10"
   },
   "https://auto.bazos.cz/inzerat/226805386/bmw-e82-123d-150kw.php": {
    "cena": 180000,
@@ -313,20 +241,20 @@
    "videno": "2026-12-07"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IkAsS.html": {
-   "cena": 151140,
-   "videno": "2026-12-09"
+   "cena": 150865,
+   "videno": "2026-12-10"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ikzke.html": {
-   "cena": 159384,
-   "videno": "2026-12-09"
+   "cena": 159094,
+   "videno": "2026-12-10"
   },
   "https://auto.bazos.cz/inzerat/227231707/bmw-rada-1-coupe-120d-zimni-a-letni-sada-kol-servis.php": {
    "cena": 159000,
    "videno": "2026-12-07"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IlGBv.html": {
-   "cena": 163780,
-   "videno": "2026-12-09"
+   "cena": 163482,
+   "videno": "2026-12-10"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IllFG.html": {
    "cena": 156892,
@@ -341,12 +269,20 @@
    "videno": "2026-12-08"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IlPvY.html": {
-   "cena": 164330,
-   "videno": "2026-12-09"
+   "cena": 164031,
+   "videno": "2026-12-10"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Im3jr.html": {
-   "cena": 170376,
-   "videno": "2026-12-09"
+   "cena": 170066,
+   "videno": "2026-12-10"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Im5pp.html": {
+   "cena": 164031,
+   "videno": "2026-12-10"
+  },
+  "https://auto.bazos.cz/inzerat/227593696/bmw-e82-123d-coupe.php": {
+   "cena": 175000,
+   "videno": "2026-12-10"
   }
  },
  "detaily": {
@@ -357,70 +293,6 @@
    "kw": 135,
    "prevodovka": null,
    "videno": "2026-11-26"
-  },
-  "https://auto.bazos.cz/inzerat/225989941/r18-5x112-zimni-kompletni-kola-bmw-g20-g21-g22-g23-g42-3.php": {
-   "popis": "Prodám kompletní zimní sadu alu kola pro BMW řady 2 G42 coupe řady 3 G20 G21 řady 4 G22 G23 řady Z4 G29 8x18 5x112 ET30 66,6mm zimni pneumatiky 225/45 R18 95V XL vzorky použitelné, zánovní vhodne pro zadokolky RWD i ctyrkolky xDrive Sada byla jako nova porizena v roce 2024 a ma odjete dve zimni sezony. Minulou sezonu navic po defektu vymeneny dve ze stejne napravy, dve pneu tedy maji najeto pouhou cast jedne zimni sezony. Kola maji drobne provozni oderky, jsou v super stavu, bez vaznych poskozeni, rovne, neunika vzduch. 4ks alu 4ks pneu 4ks snimacu tlaku v pneumatikach RDS TPMS. 4ks originalni poklicky BMW Osobní odběr v Chomutově. Vyzvednutí po tel. dohodě. V případě zájmu pouze volat. NE SMS. Na zaslané SMS nereaguji! Aktuální dokud čtete inzerát.",
-   "rok": null,
-   "km": null,
-   "kw": null,
-   "prevodovka": null,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/226031733/m796-g42-g29-original-zimni-alu-kola-g20-g21-g22-g23-g42.php": {
-   "popis": "Prodám originální sadu kol pro vozy BMW 2 (G42), 3 (G20/G21) a 4 (G22/G23/G24) - styl M796 796M Jedná se o kompletní kola (disky + pneumatiky). Disky: originální BMW R18 5x112 styling M796 796M STAV Kola nemaji provozni oderky. Jsou rovne. Model vozidla řada 2 - G42 coupe M240i řada 3 - G20 G21 M340d M340i řada 4 - G22 G23 G24 M440i NAOPAK NEPASUJE na čtyřku G26 Číslo dílu: 6885305 Včetně senzorů hlídání tlaku v pneu TMPS 4x stejné 7,5x18 5x112 ET25 66,6mm vhodne pro xDrive, aby nebyly rozdilne obvody kola zimni pneumatiky Bridgestone Blizzak LM001 RFT M+S 225/45 R18 95H 95V hloubka dezenu 7,3 / 7,1 / 6,9 / 6,9 mm Kola maji zabudovane senzory tlaku TPMS V ceně. 4kus alu 4ks pneu dle výběru 4ks poklička 4ks TPMS senzor Osobní odběr v Chomutově. Vyzvednutí po tel. dohodě. V případě zájmu pouze volat, nebo napište na WhatsApp. NE SMS - Na zaslané SMS nereaguji!",
-   "rok": null,
-   "km": null,
-   "kw": null,
-   "prevodovka": null,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/225933937/alu-kola-5x112-r18-p239.php": {
-   "popis": "Nabízím k prodeji sadu originálních ALU kol včetně pneumatik Kola jsou rovná a bez oděrek Sundána z : 🚗 BMW řady 1 F70 Sedí i na: 🚗 BMW 2 F74 Gran Coupe A další... Kola: 8Jx18 ET54 5x112 Pneu: Goodyear zimní 225/45 R18 DOT 4124 Vzorek okolo 7,5mm Lze zaslat na dobírku Kontakt 608773224",
-   "rok": null,
-   "km": null,
-   "kw": null,
-   "prevodovka": null,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/224447521/prodam-bmw-coupe.php": {
-   "popis": "Prodám BMW 700 Coupé, r. v. 1960. Vůz je v předrenovačním stavu, více jak 35 let odstavený. Motor lze nastartovat, automobil ale v současnosti není pojízdný a vyžaduje kompletní renovaci. Vůz je téměř kompletní, chybí pouze některé drobnosti a ozdobné díly. Karoserie byla v minulosti opravována a vyžaduje další karosářské práce. Koroze je zejména na prazích a ve spodních částech předních blatníků. Zájemci rád zašlu detailní fotografie podvozku, prahů a problematických míst. K vozidlu jsou původní doklady. Automobil je v Československu/ČR od roku 1971, v současnosti je vyřazen z registru. BMW 700 Coupé je dnes vzácný a sběratelsky zajímavý historický automobil. Na rozdíl od běžnější limuzíny se dvoudveřové Coupé dochovalo v podstatně menším počtu exemplářů a na českém trhu se objevuje jen výjimečně. Celkem bylo vyrobeno přibližně 30 000 vozů této karosářské verze (designér Giovanni Michelotti). Jde o zajímavou příležitost pro sběratele nebo nadšence, který hledá méně obvyklý model BMW k renovaci. V případě vážného zájmu rád zašlu další fotografie a informace.",
-   "rok": null,
-   "km": null,
-   "kw": null,
-   "prevodovka": null,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/225918566/motor-z-f36-430i-b48b20a-rok-2018-najeto-20tis-km.php": {
-   "popis": "Prodám motor z BMW F36 430i gran coupe B48B20A je Jako nový 20tis km, cena za holý motor protiúčtem za rozbitý montáž v našem servisu 25000kč motor pasuje do F20 F22 F21 120i 118i 128i 125i 220i 225i 228i 230i F30 F31 F32 F33 318i 320i 325i 328i 330i F36 320i 328i 420i 428i 430i",
-   "rok": 2018,
-   "km": 20000,
-   "kw": null,
-   "prevodovka": null,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/225913914/kompletni-motor-mini-cooper-20-16v-n47c20a.php": {
-   "popis": "BMW N57D30A  Kompletně repasovaný motor Nabízíme k prodeji kompletně repasovaný motor BMW N57D30A 3.0D. Motor prošel odbornou generální opravou a byly vyměněny všechny opotřebitelné díly, včetně: kompletní rozvodové sady olejového čerpadla hlavních a ojničních ložisek (šál) pístních kroužků (kompresních i stíracích) všech jednorázových šroubů těsnění a gufer dalších dílů potřebných pro zajištění dlouhé životnosti motoru Motor je připraven k montáži bez dalších investic. Záruka: 6 měsíců Vhodné pro vozy: BMW řady 3 * F30 330d * F31 330d * F34 330d GT BMW řady 4 * F32 430d * F33 430d * F36 430d Gran Coupé BMW řady 5 * F10 530d * F11 530d * F07 530d GT BMW řady 6 * F06 640d Gran Coupé * F12 640d Cabrio * F13 640d Coupé BMW řady 7 * F01 730d * F02 730Ld BMW X3 * F25 xDrive30d BMW X4 * F26 xDrive30d BMW X5 * F15 xDrive30d BMW X6 * F16 xDrive30d Možnost zaslání po celé České republice i do zahraničí. Pro více informací nás neváhejte kontaktovat.",
-   "rok": null,
-   "km": null,
-   "kw": null,
-   "prevodovka": null,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/226173805/skoda-octavia-2.php": {
-   "popis": "Prodám škoda octavia 2 1.9tdi 77kw kod motoru bxe. Plně pojízdná potřeba vyměnit predni blatníky (rez) bez stk,skončila 10mesic 2026. Vice info po tel. Bmw audi skoda mercedes tdi bxe bmn turbo vstriky sedan coupe cabrio seat golf Bora octavia superb combi tdi nafta diesel 36 46 90 81 87 60 61",
-   "rok": null,
-   "km": null,
-   "kw": 77,
-   "prevodovka": null,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/226172207/orig-bmw-5x112-styling-764m-20-pomerove.php": {
-   "popis": "Sada Originálních Alu kol BMW Style M764 v barevném provedení Tmavě šedá metalíza. Parametry: Přední - > 5x112 / 9jx20 / ET28 / Č. Dílu > 8059718 / Zadní - > 5x112 / 9,5jx20 / ET39 / Č. Dílu > 8059724 / Na dvou kolech menší kosmetické vady z běžného užívání, viz foto (ručně opraveno + zaretušováno). Disky jsou vybaveny RDCi snímači tlaku pneumatik. Preferuji osobní odběr, vážné a seriózní zájemce. Po seriózním jednání možná dohoda na zaslání. Možno použit na vozy: BMW Řada 8 - G14, G15, G16 Řada 7 - G11, G12 Řada 6 - G32 Řada 5 - G30, G31, G38. M5 F90 (LCI, CS Competition) - M8 F91 F92 F93, Competition. Řada 4 - G22, G23, G26 Gran Coupe Řada 3 - G20, G21, G28 X3 - F97, G01, G45, G48 X4 - F98, G02, LCI. (možnost použití zkontrolujte v TP)",
-   "rok": null,
-   "km": null,
-   "kw": null,
-   "prevodovka": null,
-   "videno": "2026-11-09"
   },
   "https://www.sbazar.cz/automoto275/detail/234127455-bmw-328ci-e46-coupe": {
    "popis": "BMW 328CI E46, Coupe,\nprodám toto BMW 3 řady s označením E46 coupe 328ci se spolehlivou a snad nejlepší motorizaci co se montovala.\nR.v 2000, najeto 230tis, krásná modrá barva\n\nAuto má snad max výbavu, ze které je vše funkční, vč. klimatizace, displeje, šíbru, multifunkce, parkovacích senzorů, zadní el. roletky, cd-changeru,\n\n!Auto je vpodstatě bez koroze, všechny zvedací body na místě nezrezlé, prahy v pořádku.\n\nInformace o autě:\n- motor 2.8 benzin M52B28TU 142kW\n- rok výroby 200\n- nájezd 206.000km\n- platná STK do 2/2026\n- auto pravidelně servisováno\n\nVýbava:\n- kožený interiér\n-hudba harman kardon!\n-velké 2din radio originál bmw\n- vyhřívaná přední el. sedadla s pamětí\n- display\n- xenony\n-doplňky M, třiramenny multifunkční volant,\n-automatická převodovka\n-servo, centrál na dálku\n-airbagy, ABS, asr,\n- automatická klimatizace\n- Autorádio FM, AUX, CD, changer funkční\n- dálkové centrální zamykání\n- loketní opěrka\n- 4x elektrická okna\n- el. šíbr funkční\n- zadní parkovací senzory\n- venkovní teploměr\nCena na plechových kolech\n104990",
@@ -444,7 +316,7 @@
    "km": null,
    "kw": 110,
    "prevodovka": "manual",
-   "videno": "2026-12-09"
+   "videno": "2026-12-10"
   },
   "https://www.sbazar.cz/speedcb23/detail/234696435-bmw-rada-3-320i-coupe-facelift-android": {
    "popis": "Prodám BMW E92 320i, r.v. 2010, 1995ccm/125kW, najeto 249000km, BMW E92 LCi, kupé po privátních majitelích se servisní knihou, nechybí ani poslední protokol STK a částečná fakturace, z výbavy zmíníme multimediální rádio s Android, 18\" alu kola Brock atd., číslo 20",
@@ -460,7 +332,7 @@
    "km": 269800,
    "kw": null,
    "prevodovka": null,
-   "videno": "2026-12-09"
+   "videno": "2026-12-10"
   },
   "https://www.sbazar.cz/34bff442a0b91045b7b5e918024de694/detail/234162690-bmw-328ci-e46": {
    "popis": "bMW 328CI E46, Coupe,\nprodám toto BMW 3 řady s označením E46 coupe 328ci se spolehlivou a snad nejlepší motorizaci co se montovala.\nR.v 2000, najeto 230tis, krásná modrá barva\n\nAuto má snad max výbavu, ze které je vše funkční, vč. klimatizace, displeje, šíbru, multifunkce, parkovacích senzorů, zadní el. roletky, cd-changeru,\n\n!Auto je vpodstatě bez koroze, všechny zvedací body na místě nezrezlé, prahy v pořádku.\n\nInformace o autě:\n- motor 2.8 benzin M52B28TU 142kW\n- rok výroby 200\n- nájezd 206.000km\n- platná STK do 2/2026\n- auto pravidelně servisováno\n\nVýbava:\n- kožený interiér\n-hudba harman kardon!\n-velké 2din radio originál bmw\n- vyhřívaná přední el. sedadla s pamětí\n- display\n- xenony\n-doplňky M, třiramenny multifunkční volant,\n-automatická převodovka\n-servo, centrál na dálku\n-airbagy, ABS, asr,\n- automatická klimatizace\n- Autorádio FM, AUX, CD, changer funkční\n- dálkové centrální zamykání\n- loketní opěrka\n- 4x elektrická okna\n- el. šíbr funkční\n- zadní parkovací senzory\n- venkovní teploměr\nCena na plechových kolech\n104990",
@@ -476,23 +348,7 @@
    "km": null,
    "kw": 130,
    "prevodovka": null,
-   "videno": "2026-12-09"
-  },
-  "https://auto.bazos.cz/inzerat/226182103/original-alu-kola-bmw-1-f40-2-gran-coupe-f44-2054518.php": {
-   "popis": "+420 773 662 532 Prodám originální sadu ALU kol \"styling 711 M\" na vozy BMW 1 typ F40, BMW 2 Gran Coupé F44. Číslo dílu: 6877550. Rozměr disku 6,5Jx18, ET41, rozteč 5x112. Kola jsou obuta do zimních pneumatik Goodyear UltraGrip Performance Gen-1 205/45/R18 90H DOT2022, vzorek 2x5,5mm (70%) a 2x6,5mm (85%). Kola jsou bez poškození od obrubníku, použitá. Včetně senzorů tlaku pneumatik TPMS. Aktuální do smazání. Možnost zaslat na dobírku. Na sms nereaguji. Více foto na vyžádání.",
-   "rok": null,
-   "km": null,
-   "kw": null,
-   "prevodovka": null,
-   "videno": "2026-11-09"
-  },
-  "https://auto.bazos.cz/inzerat/226197157/originalni-zimni-sada-bmw-8-styling-m727-v-rozmerech-8x19-et.php": {
-   "popis": "Nabízím k prodeji originální zimní sadu BMW 8 STYLING M727 v rozměrech 8x19 ET26 a 9x19 ET41 včetně zimních pneumatik 245/40 R19 98V XL a 275/35 R19 100V XL Pirelli P-Zero Winter* RSC a čidel tlaku RDCi. Super stav bez škrábanců! Sada byla kupována v roce 2023. Pneu jsou 2ks na dojetí tento rok, další dvě mají mají ještě hezký vzorek. Disky sou fakt moc hezký, vyčistěný. Mohu udělat doklad na prodej. BMW řady 8 (generace G14 Coupé, G15 Cabrio, G16 Gran Coupé)",
-   "rok": null,
-   "km": null,
-   "kw": null,
-   "prevodovka": null,
-   "videno": "2026-11-09"
+   "videno": "2026-12-10"
   },
   "https://auto.bazos.cz/inzerat/226196608/bmw-e92-coupe-20-benzin.php": {
    "popis": "Na predaj Bmw coupe E92 2,0 benzin 120 kw 2008 rok, cierna metaliza, naj 179 000 km, klima automatic,el. okna, multifunkcny volant, ABS, esp, dovezne s papiermi na prihlasenie. NA SMS NEODPOVEDAME, trnava slovensko VIN: WBAWA71050J004177 Najazdené km: 179000  cena 3700 euro",
@@ -540,7 +396,7 @@
    "km": null,
    "kw": null,
    "prevodovka": null,
-   "videno": "2026-12-09"
+   "videno": "2026-12-10"
   },
   "https://auto.bazos.cz/inzerat/226246601/bmw-e82-123d-coupe.php": {
    "popis": "Dobrý den, nabízím k prodeji svoje daily. BMW e82 123d s automatickou převodovkou ZF6HP19. Auto má nízkou spotřebu skvěle táhne a umí být zábavné + super zvuk na diesel. Do auta investováno kolem 100 tisíc aby vše fungovalo jak má a bylo vše v pořádku. Co na autě bylo děláno + úpravy Rozvody 260tkm Výměna oleje v převodovce 280tkm Tónování oken 280tkm AP podvozek 280km Přetěsněné vstřiky 280tkm Nové 1M r18 287tkm Nové letní pneu laufenn 287tkm Nové brzdy komplet zimermann 287tkm Nové náboje zadních kol 287tkm Nové horní uložení 287tkm Nový olej + filtry 287tkm Maxton difuzor vložka 290tkm Maxton SPOILER DUCKTAIL Černá alcantara strop a doplňky Downpipe + straightpipe 290tkm EGR, DPF off 290tkm ECU + TCU 290tkm (upravytdi) 150 > 180kw + hardcut Nová koncovka výfuku 2x88mm Kladky klimakompresoru, ramena pro úpravu odklonu (přelisovaná na lepší siláče) + geo + přepevnění výfuku + čidla xy 291tkm K autu přidám kompletní originál výfuk Na ceně se dá dohodnout podle jednání Vice info po telefonu",
@@ -548,7 +404,7 @@
    "km": 291000,
    "kw": 180,
    "prevodovka": null,
-   "videno": "2026-12-09"
+   "videno": "2026-12-10"
   },
   "https://auto.bazos.cz/inzerat/226805386/bmw-e82-123d-150kw.php": {
    "popis": "PRODÁM E82 123D 150kw Auto je v krásném stavu Nová STK Motor n47d20b 1000km zpět - nové rozvody , hlavní a ojniční ložiska , olejové čerpadlo a komplet těsnění Bohatá výbava Xenon Aktivní řízení Multifunkční volant Tempomat Keyless - Bezklíčkové odemykání a startování Elektronicky sklopná zrcátka Panoramatické střešní okno - elektrické Vyhřívané sedačky Automatické svícení Elektricky ovládané sedačky Najeto 335tkm Podvozkově perfektní bez vůlí bez koroze e81 e82 e87 e88 120d 123d 1er coupe",
@@ -564,7 +420,7 @@
    "km": null,
    "kw": 130,
    "prevodovka": "manual",
-   "videno": "2026-12-09"
+   "videno": "2026-12-10"
   },
   "https://auto.bazos.cz/inzerat/227231707/bmw-rada-1-coupe-120d-zimni-a-letni-sada-kol-servis.php": {
    "popis": "Prodám BMW 120d. Auto s ohledem na stáří a nájezd ve skvělém stavu. Pravidelný servis (olej před 3000 km, brzdová kapalina, hadičky). Z větších servisů - rozvody, spojka, kotouče, řemenice + řemen, žhavení, rozleštění světel, lak karoserie.. Vůz denně v provozu, nikde nic neklepe, plynulý chod. Z výbavy: automatická klimatizace, couvací kamera, tempomat, letní a zimní sada kol. Pro více info piště email , zavolám zpět. Cena k jednání. VIN: WBAUR31070VF11151 Najeto: 280 500 km Vyrobeno: 12/2007 V provozu od: 4/2008 Karosérie: Kupé Barva: Šedá Klimatizace: Automatická Počet dveří: 2 Palivo: Nafta Objem: 1 995 ccm Výkon: 130 kW (177 koní) Převodovka: Manuální Převodový stupeň: 6 stupňová Pohon: Pohon zadních kol STK: 1/2028 Výbava vozu Bezpečnostní systémy: ABS, ESP, Protiprokluzový systém kol (ASR) Asistenční systémy: Parkovací kamera, Tempomat Zabezpečení vozidla: Centrální zamykání, Dálkové centrální zamykání Vnitřní výbava a komfort: El. ovládání oken, El. ovládání zrcátek, Multifunkční volant, Nastavitelný volant, Posilovač řízení, Senzor tlaku v pneumatikách, Venkovní teploměr Palubní systémy a konektivita: Autorádio, CD přehrávač, Originální autorádio, Palubní počítač Sedadla: Dělená zadní sedadla Vnější výbava: Litá kola",
@@ -573,14 +429,22 @@
    "kw": 130,
    "prevodovka": "manual",
    "videno": "2026-12-07"
+  },
+  "https://auto.bazos.cz/inzerat/227593696/bmw-e82-123d-coupe.php": {
+   "popis": "PRODÁM E82 123D 150kw Auto je v krásném stavu Nová STK Motor n47d20b 1000km zpět - nové rozvody , hlavní a ojniční ložiska , olejové čerpadlo a komplet těsnění Bohatá výbava Xenon Aktivní řízení Multifunkční volant Tempomat Keyless - Bezklíčkové odemykání a startování Elektronicky sklopná zrcátka Panoramatické střešní okno - elektrické Vyhřívané sedačky Automatické svícení Elektricky ovládané sedačky Najeto 335tkm Podvozkově perfektní bez vůlí bez koroze e81 e82 e87 e88 120d 123d 1er coupe",
+   "rok": null,
+   "km": 335000,
+   "kw": 150,
+   "prevodovka": null,
+   "videno": "2026-12-10"
   }
  },
  "souhrn": {
-  "kontrola": "09.12.2026 21:41",
-  "vyhovuje": 15,
-  "nove": 1,
-  "zlevnene": 11,
-  "nejlevnejsi": 151140,
+  "kontrola": "10.12.2026 23:28",
+  "vyhovuje": 16,
+  "nove": 2,
+  "zlevnene": 12,
+  "nejlevnejsi": 150865,
   "chyby": []
  }
 }
