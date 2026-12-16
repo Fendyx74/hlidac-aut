@@ -10513,7 +10513,7 @@
    "videno": "2026-12-16"
   },
   "https://auto.bazos.cz/inzerat/227671299/skoda-fabia-iii-combi-10-tsi-81-kw-dsg-monte-carlo.php": {
-   "cena": 209000,
+   "cena": 189000,
    "videno": "2026-12-16"
   },
   "https://auto.bazos.cz/inzerat/227659327/skoda-fabia-10tsi-70kw-style-plus-kombi-cam-bi-led-taz.php": {
@@ -11230,6 +11230,46 @@
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211623233": {
    "cena": 229000,
+   "videno": "2026-12-16"
+  },
+  "https://auto.bazos.cz/inzerat/227847222/fabia-iii-tsi-70-kw-cr-r18-po-1majiteli-odpocet-dph.php": {
+   "cena": 150000,
+   "videno": "2026-12-16"
+  },
+  "https://auto.bazos.cz/inzerat/227851746/skoda-fabia-3-14-tdi-77kw105ps-rok-2015.php": {
+   "cena": 155000,
+   "videno": "2026-12-16"
+  },
+  "https://auto.bazos.cz/inzerat/227849584/prodam-skoda-fabia-12tsi-81kw-6kv.php": {
+   "cena": 169000,
+   "videno": "2026-12-16"
+  },
+  "https://auto.bazos.cz/inzerat/227852647/skoda-fabia-14-tdi-66kw-monte-carlo-serviska.php": {
+   "cena": 174900,
+   "videno": "2026-12-16"
+  },
+  "https://auto.bazos.cz/inzerat/227851778/skoda-fabia-12-tsi-66-kw.php": {
+   "cena": 189900,
+   "videno": "2026-12-16"
+  },
+  "https://auto.bazos.cz/inzerat/227850563/skoda-fabia-10-tsi-70-kw-combi.php": {
+   "cena": 193900,
+   "videno": "2026-12-16"
+  },
+  "https://auto.bazos.cz/inzerat/227848363/skoda-fabia-3-combi-10-tsi-70-kw-rv2018.php": {
+   "cena": 200000,
+   "videno": "2026-12-16"
+  },
+  "https://auto.bazos.cz/inzerat/227844883/skoda-fabia-kombi-12-tsi-66-kw-1majitelkoupeno-v-cz.php": {
+   "cena": 208000,
+   "videno": "2026-12-16"
+  },
+  "https://auto.bazos.cz/inzerat/227849415/skoda-fabia-10-tsi-70-kwpark-senzory.php": {
+   "cena": 214900,
+   "videno": "2026-12-16"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211624016": {
+   "cena": 219900,
    "videno": "2026-12-16"
   }
  },
@@ -17169,13 +17209,29 @@
    "kw": 70,
    "prevodovka": "manual",
    "videno": "2026-12-16"
+  },
+  "https://auto.bazos.cz/inzerat/227848363/skoda-fabia-3-combi-10-tsi-70-kw-rv2018.php": {
+   "popis": "Bazary nevolat! Po Vánocích bude k prodeji velmi pěkná Fabie III kombi.Garážová, najeto pouze necelých, poctivých 106000km,od výroby byl vlastník důchodce. Jsem druhý majitel. Má tažné zařízení, hagusy. Velmi pěkné potahy vyrobené přímo na toto auto. Hliníková kola 16\". Cena 200.000 Kč. Obec Kobyly. Zatím pište pouze mejly a s bazary nejednám!",
+   "rok": null,
+   "km": 106000,
+   "kw": 70,
+   "prevodovka": null,
+   "videno": "2026-12-16"
+  },
+  "https://auto.bazos.cz/inzerat/227847222/fabia-iii-tsi-70-kw-cr-r18-po-1majiteli-odpocet-dph.php": {
+   "popis": "Prodám seriózním prodejem velmi zachovalý, udržovaný a pravidelně servisovaný vůz ŠKODA FABIA 1.0 TSI combi o výkonu 70KW s manuální převodovkou a z roku 2018, STK 05/2028. Najeto 188 000km - doložím servisní historií a výpisem z STK. Auto pravidelně servisováno, rozvody za 20000km, olej za 6000 km. Auto koupeno v Česku jako nové po jediném majiteli. S autem lze ihned odjet. Interiér čistý, pěkný, neponičený po nekuřákovi. Karoserie velmi solidní, bez koroze a boulí. Výbava: 6x airbag, ABS, ASR, ESP, asistent nouzového brždění, funkční klimatizace, originál rádio na SD, USB a připojením pro telefon, solidní letní pneu 185/60 R15 s originál poklicemi, isofix, palubní počítač, kožený volant, el.okna 2x, tempomat, parkovací senzory, el. zrcátka, kontrola tlaku v pneu, servo - posilovač řízení, deaktivace airbagu spolujezdce, zadní stěrač, přední mlhovky, originální koberce, centrální zamykání na dálkové ovládání, reserva. Telefonický kontakt pro více info a sjednání termínu prohlídky kdykoliv.",
+   "rok": null,
+   "km": 188000,
+   "kw": 70,
+   "prevodovka": "manual",
+   "videno": "2026-12-16"
   }
  },
  "souhrn": {
-  "kontrola": "16.12.2026 18:03",
-  "vyhovuje": 1063,
-  "nove": 32,
-  "zlevnene": 12,
+  "kontrola": "17.12.2026 00:58",
+  "vyhovuje": 1062,
+  "nove": 4,
+  "zlevnene": 1,
   "nejlevnejsi": 150000,
   "chyby": []
  }

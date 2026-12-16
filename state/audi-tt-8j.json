@@ -297,7 +297,7 @@
    "videno": "2026-12-16"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-ID6IeH1E.html": {
-   "cena": 160162,
+   "cena": 159613,
    "videno": "2026-12-16"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-ID6IhhCw.html": {
@@ -720,10 +720,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "16.12.2026 18:04",
-  "vyhovuje": 39,
+  "kontrola": "17.12.2026 00:59",
+  "vyhovuje": 34,
   "nove": 0,
-  "zlevnene": 0,
+  "zlevnene": 1,
   "nejlevnejsi": 150000,
   "chyby": []
  }

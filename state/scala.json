@@ -871,6 +871,14 @@
   "https://www.sbazar.cz/ZdeKupAuto/detail/236859577-skoda-scala-10tsi-70kw-stylecr1maj": {
    "cena": 228000,
    "videno": "2026-12-16"
+  },
+  "https://www.autobazar.eu/detail/skoda-scala-style-10-tsi-81-kw-2021/Aege4OEg_hS/": {
+   "cena": 186106,
+   "videno": "2026-12-16"
+  },
+  "https://auto.bazos.cz/inzerat/227843358/skoda-scala-10-tsi-led.php": {
+   "cena": 199000,
+   "videno": "2026-12-16"
   }
  },
  "detaily": {
@@ -1812,8 +1820,8 @@
   }
  },
  "souhrn": {
-  "kontrola": "16.12.2026 18:03",
-  "vyhovuje": 101,
+  "kontrola": "17.12.2026 00:57",
+  "vyhovuje": 102,
   "nove": 1,
   "zlevnene": 0,
   "nejlevnejsi": 159380,
