@@ -9,7 +9,7 @@
    "videno": "2026-11-19"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IcEKn.html": {
-   "cena": 164520,
+   "cena": 164550,
    "videno": "2026-12-16"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IhG3W.html": {
@@ -21,7 +21,7 @@
    "videno": "2026-12-04"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ig6Zs.html": {
-   "cena": 174939,
+   "cena": 174971,
    "videno": "2026-12-16"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ijiv3.html": {
@@ -33,7 +33,7 @@
    "videno": "2026-12-06"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IhOh0.html": {
-   "cena": 174939,
+   "cena": 174971,
    "videno": "2026-12-16"
   },
   "https://auto.bazos.cz/inzerat/225693274/bmw-e82-coupe.php": {
@@ -53,7 +53,7 @@
    "videno": "2026-11-18"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6I3oqO.html": {
-   "cena": 218811,
+   "cena": 218851,
    "videno": "2026-12-16"
   },
   "https://auto.bazos.cz/inzerat/226246601/bmw-e82-123d-coupe.php": {
@@ -69,7 +69,7 @@
    "videno": "2026-12-15"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IgriD.html": {
-   "cena": 170004,
+   "cena": 170035,
    "videno": "2026-12-16"
   },
   "https://auto.bazos.cz/inzerat/226805386/bmw-e82-123d-150kw.php": {
@@ -85,7 +85,7 @@
    "videno": "2026-12-15"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ikzke.html": {
-   "cena": 159036,
+   "cena": 159065,
    "videno": "2026-12-16"
   },
   "https://auto.bazos.cz/inzerat/227231707/bmw-rada-1-coupe-120d-zimni-a-letni-sada-kol-servis.php": {
@@ -93,11 +93,11 @@
    "videno": "2026-12-07"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IlGBv.html": {
-   "cena": 163423,
+   "cena": 163453,
    "videno": "2026-12-16"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IllFG.html": {
-   "cena": 156294,
+   "cena": 156322,
    "videno": "2026-12-16"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6Il9zq.html": {
@@ -105,19 +105,19 @@
    "videno": "2026-12-13"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IlqYy.html": {
-   "cena": 200166,
+   "cena": 200202,
    "videno": "2026-12-16"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IlPvY.html": {
-   "cena": 163971,
+   "cena": 164001,
    "videno": "2026-12-16"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Im3jr.html": {
-   "cena": 170004,
+   "cena": 170035,
    "videno": "2026-12-16"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Im5pp.html": {
-   "cena": 163971,
+   "cena": 164001,
    "videno": "2026-12-16"
   },
   "https://auto.bazos.cz/inzerat/227593696/bmw-e82-123d-coupe.php": {
@@ -129,11 +129,11 @@
    "videno": "2026-12-13"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6Im8N5.html": {
-   "cena": 156294,
+   "cena": 156322,
    "videno": "2026-12-16"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6ImlnY.html": {
-   "cena": 156294,
+   "cena": 156322,
    "videno": "2026-12-16"
   }
  },
@@ -268,11 +268,11 @@
   }
  },
  "souhrn": {
-  "kontrola": "16.12.2026 03:13",
+  "kontrola": "16.12.2026 18:03",
   "vyhovuje": 17,
   "nove": 0,
-  "zlevnene": 14,
-  "nejlevnejsi": 156294,
+  "zlevnene": 0,
+  "nejlevnejsi": 156322,
   "chyby": []
  }
 }
