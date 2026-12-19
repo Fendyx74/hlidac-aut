@@ -189,7 +189,7 @@
    "videno": "2026-12-19"
   },
   "https://www.sauto.cz/osobni/detail/audi/tt/211436625": {
-   "cena": 195000,
+   "cena": 194000,
    "videno": "2026-12-19"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-ID6IjUhg.html": {
@@ -394,6 +394,10 @@
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-ID6Ikz1F.html": {
    "cena": 220327,
+   "videno": "2026-12-19"
+  },
+  "https://auto.bazos.cz/inzerat/227948057/audi-tt-audi-tt-coupe-s-line-stk-new.php": {
+   "cena": 169696,
    "videno": "2026-12-19"
   }
  },
@@ -704,10 +708,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "19.12.2026 12:56",
-  "vyhovuje": 37,
+  "kontrola": "19.12.2026 22:12",
+  "vyhovuje": 38,
   "nove": 1,
-  "zlevnene": 0,
+  "zlevnene": 1,
   "nejlevnejsi": 150000,
   "chyby": []
  }

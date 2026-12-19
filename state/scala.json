@@ -899,6 +899,14 @@
   "https://auto.bazos.cz/inzerat/227906817/skoda-scala-10-tsi-rv2019-85-kw-6-rychelserviska-cr.php": {
    "cena": 229900,
    "videno": "2026-12-19"
+  },
+  "https://www.autobazar.eu/detail/skoda-scala-16-tdityle-plus-automat-cr2maj/AmPr43O-UP3/": {
+   "cena": 183750,
+   "videno": "2026-12-19"
+  },
+  "https://www.autobazar.eu/detail/skoda-scala-10-tsi-sr1maj-klima-tempomat/AewWUvmZmAo/": {
+   "cena": 186200,
+   "videno": "2026-12-19"
   }
  },
  "detaily": {
@@ -1840,9 +1848,9 @@
   }
  },
  "souhrn": {
-  "kontrola": "19.12.2026 12:54",
-  "vyhovuje": 101,
-  "nove": 0,
+  "kontrola": "19.12.2026 22:10",
+  "vyhovuje": 99,
+  "nove": 2,
   "zlevnene": 0,
   "nejlevnejsi": 162000,
   "chyby": []

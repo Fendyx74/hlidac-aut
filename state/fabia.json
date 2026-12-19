@@ -1945,11 +1945,11 @@
    "videno": "2026-12-19"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/210770573": {
-   "cena": 199000,
+   "cena": 193000,
    "videno": "2026-12-19"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/210770570": {
-   "cena": 199000,
+   "cena": 193000,
    "videno": "2026-12-19"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/210555473": {
@@ -2502,7 +2502,7 @@
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211192128": {
    "cena": 210000,
-   "videno": "2026-12-12"
+   "videno": "2026-12-19"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211240187": {
    "cena": 210000,
@@ -5209,7 +5209,7 @@
    "videno": "2026-11-26"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211473027": {
-   "cena": 169000,
+   "cena": 163000,
    "videno": "2026-12-19"
   },
   "https://www.autobazar.eu/detail/skoda-fabia-10-park-senzory-vyhr-sedacek/AmNjPQtPZTh/": {
@@ -10049,7 +10049,7 @@
    "videno": "2026-12-19"
   },
   "https://auto.bazos.cz/inzerat/227696863/fabia-kombi-style-2020.php": {
-   "cena": 175000,
+   "cena": 165000,
    "videno": "2026-12-19"
   },
   "https://www.sbazar.cz/jiribachtik/detail/236771464-skoda-fabia-3-12-tsi-66kw": {
@@ -10193,7 +10193,7 @@
    "videno": "2026-12-19"
   },
   "https://auto.bazos.cz/inzerat/227753325/skoda-fabia-3-mr-2021-nova-stk-novy-servis.php": {
-   "cena": 177000,
+   "cena": 174900,
    "videno": "2026-12-19"
   },
   "https://auto.bazos.cz/inzerat/227762908/skoda-fabia-10-tsi-70-kw.php": {
@@ -11202,6 +11202,58 @@
   },
   "https://auto.bazos.cz/inzerat/227926810/skoda-fabia-active-10-mpi-44kw.php": {
    "cena": 219800,
+   "videno": "2026-12-19"
+  },
+  "https://auto.bazos.cz/inzerat/227950988/skoda-fabia-combi-iii-12-tsi-81-kw-serviskacr-style.php": {
+   "cena": 159000,
+   "videno": "2026-12-19"
+  },
+  "https://auto.bazos.cz/inzerat/227947821/skoda-fabia-combi-12-tsi-66-kw-style-plus.php": {
+   "cena": 169900,
+   "videno": "2026-12-19"
+  },
+  "https://www.autobazar.eu/detail/skoda-fabia-10-cr2maj/AmrF0N5FCka/": {
+   "cena": 171500,
+   "videno": "2026-12-19"
+  },
+  "https://www.sbazar.cz/autostore2/detail/236942890-skoda-fabia-3-2021-led-tsi-95koni-facelift": {
+   "cena": 174900,
+   "videno": "2026-12-19"
+  },
+  "https://auto.bazos.cz/inzerat/227953325/skoda-fabia-combi-12-tsi-81-kw.php": {
+   "cena": 175000,
+   "videno": "2026-12-19"
+  },
+  "https://auto.bazos.cz/inzerat/227957627/fabia-310-mpi-55-kw-2017.php": {
+   "cena": 179000,
+   "videno": "2026-12-19"
+  },
+  "https://auto.bazos.cz/inzerat/227958192/skoda-fabia-12-tsi-66-kw.php": {
+   "cena": 189900,
+   "videno": "2026-12-19"
+  },
+  "https://auto.bazos.cz/inzerat/227957412/skoda-fabia-10-tsi-70-kw-combi.php": {
+   "cena": 189900,
+   "videno": "2026-12-19"
+  },
+  "https://auto.bazos.cz/inzerat/227955420/skoda-fabia-10-hatchback-52023klimaledtempoma.php": {
+   "cena": 209000,
+   "videno": "2026-12-19"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211637792": {
+   "cena": 210000,
+   "videno": "2026-12-19"
+  },
+  "https://www.autobazar.eu/detail/skoda-fabia-10-cr2maj-servkniha/AmxGFaelaD3/": {
+   "cena": 210700,
+   "videno": "2026-12-19"
+  },
+  "https://auto.bazos.cz/inzerat/227956564/skoda-fabia-10-tsi-70-kwpark-senzory.php": {
+   "cena": 214900,
+   "videno": "2026-12-19"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211638488": {
+   "cena": 229900,
    "videno": "2026-12-19"
   }
  },
@@ -17101,13 +17153,45 @@
    "kw": 70,
    "prevodovka": "manual",
    "videno": "2026-12-19"
+  },
+  "https://auto.bazos.cz/inzerat/227950988/skoda-fabia-combi-iii-12-tsi-81-kw-serviskacr-style.php": {
+   "popis": "Prodám Škoda Fabia III combi Style Model 2016 Čtyřválcový benzínový motor 1.2 TSi-81Kw rozvod řemenem. Motor: 1.2 TSi Výkon: 81kw ( 110 HP ) Nájezd 123 tis.km. Počet dveří: 5 Počet míst: 5 Převodovka: Manuální - 6-ti stupňová Palivo: Benzín STK: 12/2027 Země původu: Č.R. Počet airbagů: 6 Olejový servis-119 tis.km. Výbava: Tempomat Elektrická okna a zrcátka Originalni radio na AUX/USB. Palubní počitač Kožený volant- multifunkční Multimediální ovládání Kontrola tlaku v pneumatikách Parkovací asistent -přední+zadní senzory Centrál na dálkové ovládání ( 2x klíč ) Digitální klimatizace/automatická Keyless start- bezklíčkové odemykání+ start Start/stop Front Assist LED denní svícení 16’’ palcová alu kola Škoda. Loketní opěrka. Nové brzdy. Elektronická servisní knížka. K vozu Cebia. Pravidelný servis Škoda. Autobazary nevolejte.!!!!",
+   "rok": null,
+   "km": 123000,
+   "kw": 81,
+   "prevodovka": "manual",
+   "videno": "2026-12-19"
+  },
+  "https://auto.bazos.cz/inzerat/227953325/skoda-fabia-combi-12-tsi-81-kw.php": {
+   "popis": "Škoda fabia combi, rok výroby 2016, motor 1.2 TSI,81 kw, 6 kvalt,výbava multifunkční volant, digitální klimatizace, vyhřívané sedačky, park systém, tempomat, navigace,nový olej filtry, perfektní stav, dovoz Německo",
+   "rok": 2016,
+   "km": null,
+   "kw": null,
+   "prevodovka": null,
+   "videno": "2026-12-19"
+  },
+  "https://auto.bazos.cz/inzerat/227947821/skoda-fabia-combi-12-tsi-66-kw-style-plus.php": {
+   "popis": "Škoda Fabia Combi 1.2 TSI 66 kW Style Plus | 2016 | cca 130 000 km Prodáme Škodu Fabia Combi s benzínovým motorem 1.2 TSI o výkonu 66 kW ve výbavě Style Plus. Auto je ve velmi dobrém stavu, s běžnými známkami používání a je garážované. Před necelými dvěma měsíci prošlo technickou kontrolou bez závad. K dispozici jsou také některé faktury ze servisu. Výbava a doplňky: * Digitální klimatizace * Vyhřívaná přední sedadla * Sound systém * Zadní parkovací senzory * Omezovač rychlosti * Multifunkční volant * Elektricky ovládaná okna * Zatmavená zadní skla Sunset * Automaticky stmívatelné vnitřní zpětné zrcátko * Asistent rozjezdu do kopce * Funkce Corner – přisvícení do zatáček * Síťový program v zavazadlovém prostoru Další doplňky: Dodatečně osazené LED žárovky v potkávacích, dálkových a mlhových světlech včetně LED osvětlení registrační značky. K autu přidám dvě sady kol: * Zimní pneumatiky Barum (loňské) na plechových discích, vzorek cca 7–8 mm. * Letní pneumatiky Tomket, vzorek přibližně 6 mm. V případě zájmu rádi poskytneme více informací. Možnost prohlídky a zkušební jízdy. Aaa a další autobazary nevolat diky",
+   "rok": null,
+   "km": 130000,
+   "kw": 66,
+   "prevodovka": null,
+   "videno": "2026-12-19"
+  },
+  "https://www.sbazar.cz/autostore2/detail/236942890-skoda-fabia-3-2021-led-tsi-95koni-facelift": {
+   "popis": "Prodávám krásnou Škodu Fabia po Faceliftu s úsporným motorem 1.0 TSi \n\n> LED světlomety\n> Radar pro odstup vozu\n> Tažné zařízení \n> Čerstvě po nové servisní prohlídce \n> Plná servisní historie \n> STK / EK dovozová\n přihlášení pouze 800,- Kč \n\nInformace o vozu:\nNajeto: 181.xxx km\nV provozu od: 02 / 2021\nKarosérie: Kombi\nBarva: modrá\nKlimatizace: Manuální \nPočet airbagů: 6\nPočet dveří: 5\nPočet míst: 5\nPalivo: Benzin\nObjem: 999 ccm\nVýkon: 70 KW ( 95 koní)\nPřevodovka: Manuální 5 - stupňová\nPohon: Pohon předních kol\nPlní EURO: EURO 6\nZemě původu: Německo\nSTK: 02 / 2028\n\nVýbava vozu:\n ABS\n Protiprokluzový systém kol (ASR)\n Dálkové centrální zamykání\n Deaktivace airbagu spolujezdce\n ESP\n El. okna : přední \n Klimatizace manuální\n Isofix\n Klimatizovaná přihrádka\n Nastavitelný volant\n Nastavitelné sedačky\n Autorádio s BT + USB + AUX\n Posilovač řízení\n Tažné zařízení \n Tempomat \n Tónovaná skla\n Venkovní teploměr\n Výškově nastavitelná sedadla\n a spousty další výbavy.\n\n> Více info o technickém a kosmetickém stavu přes telefon či Whatsapp, na SMS nereaguji \nVyhrazuji si právo na případné chyby v textu a omlouvám se za ně\n\nŠkoda Fabia 3 III combi \n1.0 TSi",
+   "rok": 2021,
+   "km": null,
+   "kw": 70,
+   "prevodovka": "manual",
+   "videno": "2026-12-19"
   }
  },
  "souhrn": {
-  "kontrola": "19.12.2026 12:55",
-  "vyhovuje": 1080,
-  "nove": 5,
-  "zlevnene": 4,
+  "kontrola": "19.12.2026 22:11",
+  "vyhovuje": 1081,
+  "nove": 6,
+  "zlevnene": 5,
   "nejlevnejsi": 150000,
   "chyby": []
  }
