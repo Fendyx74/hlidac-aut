@@ -4557,11 +4557,11 @@
    "videno": "2026-11-20"
   },
   "https://auto.bazos.cz/inzerat/226486892/skoda-fabia-3-combi-10-tsi-70-kw-ambition-cz-dph.php": {
-   "cena": 199900,
+   "cena": 229800,
    "videno": "2026-12-20"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211457016": {
-   "cena": 199903,
+   "cena": 229800,
    "videno": "2026-12-20"
   },
   "https://www.autobazar.eu/detail/skoda-fabia-12-tsi-cr2maj-park-senzory/Am9nywwpIui/": {
@@ -5070,7 +5070,7 @@
   },
   "https://auto.bazos.cz/inzerat/226644228/skoda-fabia-iii-12-tsi-81kw-kessy.php": {
    "cena": 159000,
-   "videno": "2026-12-13"
+   "videno": "2026-12-20"
   },
   "https://www.sbazar.cz/soltova/detail/236005398-skoda-fabia-iii-monte-carlo-10tsi-70kwautklima": {
    "cena": 159000,
@@ -6622,7 +6622,7 @@
   },
   "https://auto.bazos.cz/inzerat/226970229/skoda-fabia-combi-3-12-tsi-66kw.php": {
    "cena": 180000,
-   "videno": "2026-12-19"
+   "videno": "2026-12-20"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211523739": {
    "cena": 180000,
@@ -7493,11 +7493,11 @@
    "videno": "2026-12-07"
   },
   "https://auto.bazos.cz/inzerat/227206359/skoda-fabia-3-combi-10-tsi-70-kw-tazne-cz-dph.php": {
-   "cena": 159900,
+   "cena": 179800,
    "videno": "2026-12-20"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211549164": {
-   "cena": 159900,
+   "cena": 179800,
    "videno": "2026-12-20"
   },
   "https://www.autobazar.eu/detail/skoda-fabia-12-tsi-cr2maj-park-senzory/AmRyYLD6vNZ/": {
@@ -8461,11 +8461,11 @@
    "videno": "2026-12-20"
   },
   "https://auto.bazos.cz/inzerat/227365462/skoda-fabia-3-combi-10-tsi-70-kw-ambition-czdph.php": {
-   "cena": 214900,
+   "cena": 229900,
    "videno": "2026-12-20"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211574978": {
-   "cena": 214900,
+   "cena": 229900,
    "videno": "2026-12-20"
   },
   "https://www.sbazar.cz/LukasChalcar/detail/236549896-skoda-fabia-iii-12-tsi-2017-81-kw": {
@@ -11074,6 +11074,50 @@
   },
   "https://auto.bazos.cz/inzerat/227960436/skoda-fabia-10tsi-70kwstyle-plus-cr-dph-1maj-nehava.php": {
    "cena": 225000,
+   "videno": "2026-12-20"
+  },
+  "https://auto.bazos.cz/inzerat/227981960/skoda-fabia-edition-12-tsi-servisni-kniha.php": {
+   "cena": 159000,
+   "videno": "2026-12-20"
+  },
+  "https://auto.bazos.cz/inzerat/227981888/fabia-3-12-tsi.php": {
+   "cena": 175000,
+   "videno": "2026-12-20"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211639370": {
+   "cena": 180000,
+   "videno": "2026-12-20"
+  },
+  "https://auto.bazos.cz/inzerat/227997286/skoda-fabia-12-tsi-66-kw.php": {
+   "cena": 189900,
+   "videno": "2026-12-20"
+  },
+  "https://auto.bazos.cz/inzerat/227996565/skoda-fabia-10-tsi-70-kw-combi.php": {
+   "cena": 189900,
+   "videno": "2026-12-20"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211639799": {
+   "cena": 199999,
+   "videno": "2026-12-20"
+  },
+  "https://auto.bazos.cz/inzerat/227984724/skoda-fabia-10-mpi-44-kw-active-2019-41-500-km-nebourana.php": {
+   "cena": 209000,
+   "videno": "2026-12-20"
+  },
+  "https://auto.bazos.cz/inzerat/227995894/skoda-fabia-10-tsi-70-kwpark-senzory.php": {
+   "cena": 214900,
+   "videno": "2026-12-20"
+  },
+  "https://www.sbazar.cz/Mirek.C/detail/236964922-skoda-fabia-3-combi-12tsi-81kw-dsg-2015-70445km": {
+   "cena": 219000,
+   "videno": "2026-12-20"
+  },
+  "https://auto.bazos.cz/inzerat/227998589/skoda-fabia-10tsi-1-majitel-76tkm.php": {
+   "cena": 229000,
+   "videno": "2026-12-20"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211639619": {
+   "cena": 230000,
    "videno": "2026-12-20"
   }
  },
@@ -16949,13 +16993,53 @@
    "kw": 70,
    "prevodovka": "manual",
    "videno": "2026-12-20"
+  },
+  "https://auto.bazos.cz/inzerat/227994217/fabia-rs.php": {
+   "popis": "Prodám zachovalou fabii rs. Info po telefonu.",
+   "rok": null,
+   "km": null,
+   "kw": null,
+   "prevodovka": null,
+   "videno": "2026-12-20"
+  },
+  "https://auto.bazos.cz/inzerat/227981960/skoda-fabia-edition-12-tsi-servisni-kniha.php": {
+   "popis": "SERVO,ABS,ASR,PALUBNÍ POČÍTAČ,TEMPOMAT,FRONT ASSIST, VYHŘÍVANÉ SEDAČKY,KOŽENÝ PAKET,OKNA+ZRCATKA V ELEKTRICE,CENTRÁLNÍ ZAMYKÁNÍ NA DÁLKU,ORIGINÁL RÁDIO,KLIMATRONIK,2X KLÍČ ,ORIGINÁL ZATMAVENÁ ZADNÍ OKNA,LED DENNÍ SVÍCENÍ,PARKOVACÍ SENZORY,6X AIRBAG,MLHOVKY ,DVOJITÁ PODLAHA V KUFRU ,TAŽNÉ ZAŘÍZENÍ ,ORIGINÁL ALU KOLA 16. RV. 12.2015,MOTOR 66KW. NAJETO 189000KM. SERVISNÍ KNIHA,AUTO VLASTNIL POUZE 1X MAJITEL!!!,DOVOZ SRN. AUTO JE V DOBRÉM STAVU A BEZ KOROZE,NOVÁ STK DO 11.2028, DOHLÁŠENÍ POUZE 800KČ. POUZE VOLAT.",
+   "rok": 2015,
+   "km": 189000,
+   "kw": 66,
+   "prevodovka": null,
+   "videno": "2026-12-20"
+  },
+  "https://auto.bazos.cz/inzerat/227981888/fabia-3-12-tsi.php": {
+   "popis": "Prodám Š Fabia 3,1.2 tsi, 66kw, rok 2015, cappuccino metal, nová tk, velmi pěkná,bez závad a koroze,2x klíč, central na do, el okna, climatronik, vyhřívaná sedadla, vyhřívaná zrcátka, zadní parkovací asistent, velké originální rádio,bez navigace, palubní počítač, tempomat, multifunkční volant, 8x airbag, ABS,esp, mlhovky,atd.nove kompletní brzdy,filtry, náplně.auto nic nepotřebuje, lze ihned odjet",
+   "rok": 2015,
+   "km": null,
+   "kw": 66,
+   "prevodovka": null,
+   "videno": "2026-12-20"
+  },
+  "https://www.sbazar.cz/ladislav.slamecka/detail/236966146-skoda-fabia-ii-combi-16-tdi": {
+   "popis": "Škoda Fabia II Combi 1.6 TDI 66 kW  Facelift | Velký servis | STK 2027\n\nProdám Škodu Fabia II Combi ve faceliftové verzi s úsporným naftovým motorem 1.6 TDI a pětistupňovou manuální převodovkou.\n\nVozidlo je po rozsáhlém servisu, běžně v provozu a momentálně využíváno především k dálkovému dojíždění po dálnici. Praktické a úsporné auto vhodné pro každodenní provoz.\n\nZákladní informace:\n\n* Rok výroby: 2012\n* Motor: 1.6 TDI\n* Výkon: 66 kW (90 koní)\n* Točivý moment: 230 Nm\n* Objem motoru: 1 598 cm\n* Nájezd: 295 xxx km\n* Palivo: nafta\n* Převodovka: manuální, 5stupňová\n* Pohon: přední náprava\n* Karoserie: Combi\n* Barva: stříbrná metalíza\n* STK: do roku 2027\n\nVýbava:\n\n* Tempomat\n* Zadní parkovací senzory\n* Elektrické stahování oken\n* Vyhřívaná zpětná zrcátka\n* Centrální zamykání s dálkovým ovládáním\n* Autorádio\n* Posilovač řízení\n* Přední mlhové světlomety\n* Dělená a sklopná zadní sedadla\n* Výškově nastavitelné sedadlo řidiče\n* Nastavitelný volant\n* Prostorný zavazadlový prostor\n\nServis provedený za poslední rok:\n\n* Výměna motorového oleje a olejového filtru\n* Výměna vzduchového a palivového filtru\n* Výměna brzdové kapaliny\n* Kompletní zadní brzdy\n* Rameno nápravy\n* Stabilizátory\n* Čepy řízení\n* Vodní čerpadlo\n* Poloosa\n* Vyvařené prahy\n* Nové těsnění pod hlavou motoru\n* Nové těsnění pod sběrným potrubím\n* Alternátor\n* Kompletně nové centrální zamykání\n* Repas vstřikovače\n\nDo vozidla bylo během posledního roku investováno v rámci rozsáhlého servisu. Automobil je pravidelně využíván, stav odpovídá jeho stáří a počtu najetých kilometrů.\n\nK vozidlu přidám druhou, letní sadu pneumatik.\n\nVíce informací rád poskytnu po telefonu. Osobní prohlídka a zkušební jízda po domluvě.",
+   "rok": 2012,
+   "km": 295000,
+   "kw": 66,
+   "prevodovka": "manual",
+   "videno": "2026-12-20"
+  },
+  "https://www.sbazar.cz/Mirek.C/detail/236964922-skoda-fabia-3-combi-12tsi-81kw-dsg-2015-70445km": {
+   "popis": "Škoda Fabia III Combi Elegance 1.2TSI 81kw DSG, 70445km\n\n\nKrásné auto s vysokou výbavou, hezká karoserie bez kosmetických vad, čistý nekuřácký interiér, najeto pouze smluvně garantovaných a doložitelných 70445km, Automatická převodovka DSG, pravidelný servis pouze v autorizovaném servisu Škoda, servisní kniha + palubní dokumentace, 2x originální klíč, nízké provozní náklady spotřeba benzinu 4,8l, nízké povinné ručení.\n\nSmluvně garantuji původ vozu i najeté kilometry\n\nRok výroby: 8/2015\nMotor: čtyřválec 1.2 TSI (81 kW) s rozvodovým řemenem\nBarva: Modrá světlá metalíza\nNová TK do 10/2028\n\n Výbava Elegance:\n\nKomfort & interiér\n\n Kožený multifunkční tříramenný volant\n Automatická dvouzónová klimatizace Climatronic.\n Palubní počítač.\n 4x El. ovládaná okna.\n Kožený paket\n El. zrcátka + vyhřívaná.\n Loketní opěrka.\n Vyhřívaná sedadla.\n Senzor deště.\n Bezklíčkový start\n System KESSY\n Senzor světel.\n Monochromatické zrcátko.\n Dvojité dno kufru.\n\nMultimedia & konektivita\n\n Originální dotykový infotainment Škoda\n Originální satelitní navigace\n DAB autorádio\n Bluetooth\n USB\n AUX\n Handsfree\n Ovládání na volantu\n\nBezpečnost & asistenty\n\n\n Front Assist  systém nouzového brzdění\n Tempomat\n Parkovací senzory\n 10x Airbag\n Možnost deaktivace airbagu spolujezdce\n ESP elektronický stabilizační systém\n ABS protiblokovací brzdový systém\n ASR Protiprokluzový systém\n ISOFIX i na předním sedadle.\n\nExteriér\n\n\n\n LED denní svícení\n LED zadní světla\n Originální alu kola 15\n Mlhovky s přísvitem do zatáček\n Originál tónovaná skla\n Automatické led denní svícení\n\n\n\n\nPodobné jako Volkswagen Polo, Golf, Audi A3, Ibiza",
+   "rok": 2015,
+   "km": 70445,
+   "kw": 81,
+   "prevodovka": "automat",
+   "videno": "2026-12-20"
   }
  },
  "souhrn": {
-  "kontrola": "20.12.2026 13:00",
-  "vyhovuje": 1072,
-  "nove": 5,
-  "zlevnene": 3,
+  "kontrola": "20.12.2026 22:29",
+  "vyhovuje": 1069,
+  "nove": 7,
+  "zlevnene": 0,
   "nejlevnejsi": 150000,
   "chyby": []
  }

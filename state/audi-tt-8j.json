@@ -313,7 +313,7 @@
    "videno": "2026-12-20"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-OLX_ID6IlX90.html": {
-   "cena": 159585,
+   "cena": 157377,
    "videno": "2026-12-20"
   },
   "https://www.sauto.cz/osobni/detail/audi/tt/210562337": {
@@ -712,10 +712,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "20.12.2026 13:01",
-  "vyhovuje": 39,
-  "nove": 1,
-  "zlevnene": 0,
+  "kontrola": "20.12.2026 22:30",
+  "vyhovuje": 38,
+  "nove": 0,
+  "zlevnene": 1,
   "nejlevnejsi": 150000,
   "chyby": []
  }

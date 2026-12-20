@@ -285,7 +285,7 @@
    "videno": "2026-12-20"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IlPto.html": {
-   "cena": 198792,
+   "cena": 192717,
    "videno": "2026-12-20"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IkQt7.html": {
@@ -709,13 +709,21 @@
    "kw": null,
    "prevodovka": null,
    "videno": "2026-12-20"
+  },
+  "https://auto.bazos.cz/inzerat/227994392/bmw-rad-3-335i-coupe-xdrive.php": {
+   "popis": "Predám BMW Rad 3 (335i xDrive A/T), ročník 10/2007, s benzínovým motorom s výkonom 225 kW a nájazdom 235 200 km. Vozidlo disponuje 6-stupňovou automatickou prevodovkou s radením pod volantom a pohonom všetkých kolies xDrive. Auto bolo jazdené výhradne víkendovo a nikdy nejazdilo v zime. Len pred pár tisíc kilometrami prešlo veľkým servisom, počas ktorého boli vymenené obidve turbodúchadlá, nové tlmiče, lambda sondy, podtlakové hadičky a vedľajší rozvod. Zároveň bol vymenený olej v prevodovke. Vozidlo disponuje vysokou úrovňou výbavy, ktorá spája luxus a športovosť. Hlavné prvky výbavy: • Elektrické podávanie bezpečnostných pásov (špecifický prémiový prvok pre verziu Coupé) • Športový  kožený interiér s vyhrievanými sedadlami • Multifunkčný volant s radením prevodových stupňov (F1 radenie) • Tempomat pre komfortnú jazdu na dlhé trasy • Plne automatická dvojzónová klimatizácia Značka:BMW Model:Rad 3 Mesiac / Rok:10 / 2007 Spresnenie:335 i xDrive A/T Palivo:Benzín Prevodovka:6-st. automatická Výkon:225 kW Najazdené km:235 200 km VIN:WBAWC71078E061026 Bezpečnosť: ABS, Airbagy, Airbagy - počet, Alarm, Centrálne zamykanie, Deaktivácia airbagov, DSC, ESP, Imobilizér, Isofix, Systém kontroly tlaku v pneumatikách (TPMS) Komfort: Klimatizácia manuálna, Lakťová opierka, Tempomat, Elektrické zrkadlá, Elektrické okná 4x, Vyhrievané sedačky, Kožený interiér, Palubný počítač, Posilňovač riadenia, Rádio + CD, Diaľkové ovládanie zamykania, Radenie pod volantom MOŽNÝ VÝHODNÝ AUTOÚVER V prípade záujmu ma neváhajte kontaktovať, možnosť obhliadky vozidla kedykoľvek. Tel: 0951 019 012 KONTAKT: +421 951 019 012",
+   "rok": 2007,
+   "km": 235200,
+   "kw": 225,
+   "prevodovka": "automat",
+   "videno": "2026-12-20"
   }
  },
  "souhrn": {
-  "kontrola": "20.12.2026 13:00",
+  "kontrola": "20.12.2026 22:29",
   "vyhovuje": 42,
-  "nove": 1,
-  "zlevnene": 0,
+  "nove": 0,
+  "zlevnene": 1,
   "nejlevnejsi": 154063,
   "chyby": []
  }
