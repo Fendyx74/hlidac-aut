@@ -241,7 +241,7 @@
    "videno": "2026-12-22"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-ID6If2Qz.html": {
-   "cena": 162604,
+   "cena": 158745,
    "videno": "2026-12-22"
   },
   "https://www.sbazar.cz/autovsetin/detail/230028041-audi-tt-18t-quattro-165kw": {
@@ -394,6 +394,10 @@
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-ID6Ihsaf.html": {
    "cena": 192368,
+   "videno": "2026-12-22"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/audi-tt-ID6In37a.html": {
+   "cena": 203392,
    "videno": "2026-12-22"
   }
  },
@@ -712,10 +716,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "22.12.2026 14:54",
-  "vyhovuje": 36,
-  "nove": 0,
-  "zlevnene": 14,
+  "kontrola": "22.12.2026 23:59",
+  "vyhovuje": 37,
+  "nove": 1,
+  "zlevnene": 1,
   "nejlevnejsi": 150000,
   "chyby": []
  }

@@ -293,7 +293,7 @@
    "videno": "2026-12-22"
   },
   "https://www.sauto.cz/osobni/detail/bmw/rada-3/210209891": {
-   "cena": 189000,
+   "cena": 169000,
    "videno": "2026-12-22"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6Im2by.html": {
@@ -688,10 +688,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "22.12.2026 14:53",
-  "vyhovuje": 37,
-  "nove": 1,
-  "zlevnene": 19,
+  "kontrola": "22.12.2026 23:58",
+  "vyhovuje": 36,
+  "nove": 0,
+  "zlevnene": 1,
   "nejlevnejsi": 151580,
   "chyby": []
  }

@@ -901,7 +901,7 @@
    "videno": "2026-11-26"
   },
   "https://www.sauto.cz/osobni/detail/volkswagen/golf/211370940": {
-   "cena": 212500,
+   "cena": 219000,
    "videno": "2026-12-22"
   },
   "https://www.sauto.cz/osobni/detail/volkswagen/golf/211333533": {
@@ -918,7 +918,7 @@
   },
   "https://www.sbazar.cz/GolfGrup/detail/234861960-volkswagen-golf-koupeny-v-cz": {
    "cena": 219000,
-   "videno": "2026-12-12"
+   "videno": "2026-12-22"
   },
   "https://www.sbazar.cz/jskola/detail/234485865-volkswagen-golf-14-tsi-cup-benzin-manualni": {
    "cena": 219000,
@@ -993,7 +993,7 @@
    "videno": "2026-12-22"
   },
   "https://www.sauto.cz/osobni/detail/volkswagen/golf/211372230": {
-   "cena": 215000,
+   "cena": 204900,
    "videno": "2026-12-22"
   },
   "https://auto.bazos.cz/inzerat/224849364/volkswagen-golf-16-tdi-85kw.php": {
@@ -3425,7 +3425,7 @@
    "videno": "2026-12-06"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6I8CtE.html": {
-   "cena": 179691,
+   "cena": 190715,
    "videno": "2026-12-22"
   },
   "https://auto.bazos.cz/inzerat/227195096/vw-golf-vii-10-tsi-nova-stk-rok-2017-servis-volkswagen.php": {
@@ -4961,7 +4961,7 @@
    "videno": "2026-12-22"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6ImNS8.html": {
-   "cena": 176384,
+   "cena": 159848,
    "videno": "2026-12-22"
   },
   "https://auto.bazos.cz/inzerat/227931138/volkswagen-golf-12tsi-77kw-2014-cr-125tkm.php": {
@@ -5162,6 +5162,46 @@
   },
   "https://www.autobazar.eu/detail/vw-golf-15-tsi-servkniha-navi-tempomat/Am-lCjU2xZD/": {
    "cena": 229689,
+   "videno": "2026-12-22"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6In1uI.html": {
+   "cena": 153784,
+   "videno": "2026-12-22"
+  },
+  "https://auto.bazos.cz/inzerat/228065647/volkswagen-golf-20-tdi-gtd.php": {
+   "cena": 160000,
+   "videno": "2026-12-22"
+  },
+  "https://www.sbazar.cz/autokarel1/detail/237009640-volkswagen-golf-20-tdi-gtd": {
+   "cena": 160000,
+   "videno": "2026-12-22"
+  },
+  "https://www.sauto.cz/osobni/detail/volkswagen/golf/211647608": {
+   "cena": 160000,
+   "videno": "2026-12-22"
+  },
+  "https://auto.bazos.cz/inzerat/228065718/volkswagen-golf-16-tdi-85-kw-nova-stk-nafta.php": {
+   "cena": 175000,
+   "videno": "2026-12-22"
+  },
+  "https://auto.bazos.cz/inzerat/228066143/volkswagen-golf-12-tsi-nove-rozvody-servkniha.php": {
+   "cena": 178000,
+   "videno": "2026-12-22"
+  },
+  "https://www.sbazar.cz/Balantero/detail/237010060-volkswagen-golf-12-tsi-nove-rozvody-servkni": {
+   "cena": 178000,
+   "videno": "2026-12-22"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6In2Fy.html": {
+   "cena": 208904,
+   "videno": "2026-12-22"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6In1gV.html": {
+   "cena": 214416,
+   "videno": "2026-12-22"
+  },
+  "https://auto.bazos.cz/inzerat/228067265/volkswagen-golf-vyroben-2015super-stavservisovan.php": {
+   "cena": 219000,
    "videno": "2026-12-22"
   }
  },
@@ -6364,7 +6404,7 @@
    "km": 145400,
    "kw": null,
    "prevodovka": "manual",
-   "videno": "2026-12-12"
+   "videno": "2026-12-22"
   },
   "https://www.sbazar.cz/Z.u./detail/225567805-vw-golf-vii-4x4-2016-klima-navi": {
    "popis": "Prodám Volkswagen golf VII combi 1,6tdi 4x4 81kw servisní kniha,r.v. 9/2016, najeto 222.500km, nové rozvody při 207.000km, nová baterie, denní svícení, Automatická klimatizace, 2x klíče, Navigace, multifunkční volant, handsfree, nová STK na 2 roky, zimní pneu, el. Okna, dálkový centrál.",
@@ -9629,13 +9669,61 @@
    "kw": 81,
    "prevodovka": "manual",
    "videno": "2026-12-22"
+  },
+  "https://auto.bazos.cz/inzerat/228067265/volkswagen-golf-vyroben-2015super-stavservisovan.php": {
+   "popis": "Volkswagen Golf,koupeno v CZ!!!SERVISNÍ KNÍŽKA!!!1.2,77Kw.Win:WVWZZZAUZFP045338,STK+EMISE DO 7MĚSÍCE,2027.6 rych. manuální převodovka, r.v.09/2015.Auto nebylo nikdy lakováno. Pravidelný servis, plně doložitelný,poctivé výměny co 15tisic-KM olej + filtry. Manuální převodovka, 6 rychlostních stupňů, 6x airbag, ABS, brzdový asistent, stabilizace podvozku (ESP), EDS, protiprokluzový systém kol (ASR), aut. zabrzdění v kopci, aut. klimatizace, dvouzónová klimatizace, tempomat, denní svícení, alu kola, palubní počítač, senzor stěraču,deaktivace airbagu spolujezdce, el. okna, el. zrcátka, imobilizér, alarm, centrál dálkový, výškově nastavitelné sedadlo řidiče, senzor tlaku v pneumatikách, senzor opotřebení brzdových destiček, aut. aktivace výstražných světlometů, mlhovky, USB, AUX, paměťová karta, autorádio,CD, vyhřívaná zrcátka, klimatizovaná přihrádka, dělená zadní sedadla, výsuvné opěrky hlav, isofix, tónovaná skla, zadní stěrač, nastavitelný volant, venkovní teploměr, posilovač řízení, vyhřívané trysky ostřikovačů čelního skla, plnohodnotné rezervní kolo, zadní loketní opěrka, přední pohon, malý kožený paket,auto bez investic mala spotřeba od 4,5 do 6 litru benzinu,malá pojistka,stav vozidla výborné!!!Najeto 148000KM,CENA:219000kč.Tel:608671414.",
+   "rok": 2015,
+   "km": 148000,
+   "kw": null,
+   "prevodovka": "manual",
+   "videno": "2026-12-22"
+  },
+  "https://auto.bazos.cz/inzerat/228066143/volkswagen-golf-12-tsi-nove-rozvody-servkniha.php": {
+   "popis": "Velmi dobrý technický stav, dovoz D, 2 klíče, servisní kniha, po servise - rozvody, olej, filtry, svíčky, přední kotouče a desky, čtyřválcový motor, novější generace EA211 CJZA, masážní sedačka řidiče ErgoActive, polokožené sedačky, zánovní pneu. VIN: WVWZZZAUZEP545115 Najeto: 168 492 km V provozu od: 1/2014 Klimatizace: Dvouzónová automatická Počet airbagů: 6 Palivo: Benzín Objem: 1 197 ccm Výkon: 77 kW (105 koní) Převodovka: Manuální, 6 stupňová Plní EURO: EURO 5 Serv. knížka: Ano Země původu: Německo STK: 11/2028 Výbava vozu: ABS, ESP, Protiprokluzový systém kol (ASR), Tempomat, Centrální zamykání, Dálkové centrální zamykání, Deaktivace airbagu spolujezdce, El. ovládání oken, El. ovládání zrcátek, El. parkovací brzda, Klimatizovaná přihrádka, Malý kožený paket, Nastavitelný volant, Posilovač řízení, Vyhřívaná zrcátka, CD přehrávač, Originální autorádio, Palubní počítač, Vstup paměťové karty, AUX, Isofix, Kožené potahy, Masážní sedadla, Sportovní sedadla, Vyhřívaná sedadla, Výškově nastavitelná sedadla, Dojezdové rezervní kolo, Litá kola, Tažné zařízení, Tónovaná skla, Závěsné zařízení v TP Start/Stop systém, Záruka. Pravidelný servis - servisní knížka. K vozidlu veškeré doklady - technický průkaz, protokoly STK, COC list, servisní knížka, manuály. Nízké splátky, stačí OP + ŘP + 3x výpis z bankovního účtu s výplatou - informujte se. Úvěr může žádat OSVČ, i důchodce - informujte se. Prohlídka vozidla je možná Vaším automechanikem nebo v autoservise, auto si můžete napojit na diagnostiku, máme k dispozici zvedák. Poskytnu Vám záruku 6 až 12 měsíců na skryté vady, záruku původu a kilometrů. Poradíme s přihlášením vozidla nebo přihlášení zajistíme. Více detailních foto přes whatsapp, kontaktuje mě. Nutná telefonické rezervace. Prohlídka vozidla je možná v Uničově, AUTOBAZAR BALANTERO, Litovelská ul. 1177. PSČ 78391 Uničov, IČO: 24387495 Nejedná se o návrh na uzavření smlouvy (nabídku) ve smyslu § 1731 a §1732 zákona č. 89/2012 Sb., Občanského zákoníku.",
+   "rok": 2014,
+   "km": 168492,
+   "kw": 77,
+   "prevodovka": "manual",
+   "videno": "2026-12-22"
+  },
+  "https://auto.bazos.cz/inzerat/228065718/volkswagen-golf-16-tdi-85-kw-nova-stk-nafta.php": {
+   "popis": "Prodám Volkswagen Golf. - 2017- 1 598 ccm- 85 kw- manuál 2 Majitelé, poslední servis na 155000km, 7x airbag, dvouzonová klima, serviska, dovoz Německo, euro 6 , naj: 165000km ABS, Adaptivní tempomat, Automatické svícení, Bluetooth, Dálkové centrální zamykání, Dělená zadní sedadla, El. ovládání oken, El. ovládání zrcátek, El. parkovací brzda, ESP, Imobilizér, Isofix, Litá kola, Mlhovky, Multifunkční volant, Nastavitelný volant, Originální autorádio, Palubní počítač, Parkovací senzory, Posilovač řízení, Satelitní navigace, Senzor opotřebení brzd. destiček, Senzor  stěračů, Senzor tlaku v pneumatikách, Start/Stop systém, Tónovaná skla, USB, Venkovní teploměr, Vstup paměťové karty, Vyhřívaná sedadla, Vyhřívaná zrcátka, Výškově nastavitelná sedadla, Zadní loketní opěrka, Zadní stěrač, Denní svícení, Parkovací senzory přední, Parkovací senzory zadní, Otáčkoměr, Front Assist 165 000 km V případě zájmu kontaktujte. tel. : 603827084",
+   "rok": null,
+   "km": 165000,
+   "kw": 85,
+   "prevodovka": "manual",
+   "videno": "2026-12-22"
+  },
+  "https://auto.bazos.cz/inzerat/228065647/volkswagen-golf-20-tdi-gtd.php": {
+   "popis": "Volkswagen Golf 2.0 TDI GTD 📅 Registrace : 2016 ⛽ Palivo : Nafta ⭐ Tachometr : 265.000 KM ⚙️ Objem/výkon : 1996 ccm / 135 kW 👥 Počet míst : 5 🛠️ Stav : Ojeté 🛒 Koupeno : Německo 📌 Poznámka : Vozidlo registrované v ČR s platnou technickou ve slušném stavu. Vybaveno aut. klimatizací, parkovací senzory předek + zadek, el. okna + zrcátka, multi. volant, tempomat. 🧰 Výbava : 6 rychlostních stupňů, 8x airbag, ABS, aut. Klimatizace, autorádio, centrál dálkový, el. okna, el. zrcátka, hands free, imobilizér, litá kola, manuální převodovka, mlhovky, multifunkční volant, parkovací asistent, posilovač řízení, stabilizace podvozku (ESP), tempomat, xenonové světlomety",
+   "rok": 2016,
+   "km": 265000,
+   "kw": 135,
+   "prevodovka": "manual",
+   "videno": "2026-12-22"
+  },
+  "https://www.sbazar.cz/autokarel1/detail/237009640-volkswagen-golf-20-tdi-gtd": {
+   "popis": "Volkswagen Golf 2.0 TDI GTD\n\n Registrace : 2016\n Palivo : Nafta\n Tachometr : 265.000 KM\n Objem/výkon : 1996 ccm / 135 kW\n Počet míst : 5\n Stav : Ojeté\n Koupeno : Německo\n\n Poznámka : Vozidlo registrované v ČR s platnou technickou ve slušném stavu. Vybaveno aut. klimatizací, parkovací senzory předek + zadek, el. okna + zrcátka, multi. volant, tempomat.\n\n Výbava : 6 rychlostních stupňů, 8x airbag, ABS, aut. Klimatizace, autorádio, centrál dálkový, el. okna, el. zrcátka, hands free, imobilizér, litá kola, manuální převodovka, mlhovky, multifunkční volant, parkovací asistent, posilovač řízení, stabilizace podvozku (ESP), tempomat, xenonové světlomety",
+   "rok": 2016,
+   "km": 265000,
+   "kw": 135,
+   "prevodovka": "manual",
+   "videno": "2026-12-22"
+  },
+  "https://www.sbazar.cz/Balantero/detail/237010060-volkswagen-golf-12-tsi-nove-rozvody-servkni": {
+   "popis": "Velmi dobrý technický stav, dovoz D, 2 klíče, servisní kniha, po servise - rozvody, olej, filtry, svíčky, přední kotouče a desky, čtyřválcový motor, novější generace EA211 CJZA, masážní sedačka řidiče ErgoActive, polokožené sedačky, zánovní pneu. \n\nNajeto: 168 492 km\nV provozu od: 1/2014\nKlimatizace: Dvouzónová automatická\nPočet airbagů: 6\nPalivo: Benzín\nObjem: 1 197 ccm\nVýkon: 77 kW (105 koní)\nPřevodovka: Manuální, 6 stupňová\nPlní EURO: EURO 5\nServ. knížka: Ano\nZemě původu: Německo\nSTK: 11/2028\nVýbava vozu:\n\nABS, ESP, Protiprokluzový systém kol (ASR), Tempomat, Centrální zamykání, Dálkové centrální zamykání, Deaktivace airbagu spolujezdce, El. ovládání oken, El. ovládání zrcátek, El. parkovací brzda, Klimatizovaná přihrádka, Malý kožený paket, Nastavitelný volant, Posilovač řízení, Vyhřívaná zrcátka, CD přehrávač, Originální autorádio, Palubní počítač, Vstup paměťové karty, AUX\nIsofix, Kožené potahy, Masážní sedadla, Sportovní sedadla, Vyhřívaná sedadla, Výškově nastavitelná sedadla, Dojezdové rezervní kolo, Litá kola, Tažné zařízení, Tónovaná skla, Závěsné zařízení v TP\nStart/Stop systém, Záruka.\n\nPravidelný servis - servisní knížka.\n\nK vozidlu veškeré doklady - technický průkaz, protokoly STK, COC list, servisní knížka, manuály. \n\nNízké splátky, stačí OP + ŘP + 3x výpis z bankovního účtu s výplatou - informujte se. Úvěr může žádat OSVČ, i důchodce - informujte se.\nProhlídka vozidla je možná Vaším automechanikem nebo v autoservise, auto si můžete napojit na diagnostiku, máme k dispozici zvedák. \n\nPoskytnu Vám záruku 6 až 12 měsíců na skryté vady, záruku původu a kilometrů. \nPoradíme s přihlášením vozidla nebo přihlášení zajistíme. \n\nVíce detailních foto přes whatsapp, kontaktuje mě.\n\nNutná telefonické rezervace. Prohlídka vozidla je možná v Uničově, AUTOBAZAR BALANTERO, Litovelská ul. 1177. PSČ 78391 Uničov, IČO: 24387495\n\nNejedná se o návrh na uzavření smlouvy (nabídku) ve smyslu § 1731 a §1732 zákona č. 89/2012 Sb., Občanského zákoníku.",
+   "rok": 2014,
+   "km": 168492,
+   "kw": 77,
+   "prevodovka": "manual",
+   "videno": "2026-12-22"
   }
  },
  "souhrn": {
-  "kontrola": "22.12.2026 14:54",
-  "vyhovuje": 532,
+  "kontrola": "22.12.2026 23:59",
+  "vyhovuje": 534,
   "nove": 5,
-  "zlevnene": 274,
+  "zlevnene": 2,
   "nejlevnejsi": 150000,
   "chyby": []
  }

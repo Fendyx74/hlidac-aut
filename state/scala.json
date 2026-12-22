@@ -137,7 +137,7 @@
    "videno": "2026-12-22"
   },
   "https://www.sbazar.cz/FelcmanJosef/detail/232954833-skoda-scala-10-tsi": {
-   "cena": 199000,
+   "cena": 189000,
    "videno": "2026-12-22"
   },
   "https://www.sauto.cz/osobni/detail/skoda/scala/211318965": {
@@ -874,6 +874,10 @@
   },
   "https://www.autobazar.eu/detail/skoda-scala-16-tdistyle-servkniha-tempomat/Am7qKKt8PiS/": {
    "cena": 229689,
+   "videno": "2026-12-22"
+  },
+  "https://auto.bazos.cz/inzerat/228069054/skoda-scala-10-tsi-led.php": {
+   "cena": 189000,
    "videno": "2026-12-22"
   }
  },
@@ -1776,10 +1780,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "22.12.2026 14:52",
-  "vyhovuje": 102,
-  "nove": 1,
-  "zlevnene": 25,
+  "kontrola": "22.12.2026 23:57",
+  "vyhovuje": 101,
+  "nove": 0,
+  "zlevnene": 1,
   "nejlevnejsi": 162000,
   "chyby": []
  }
