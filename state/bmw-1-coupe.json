@@ -5,7 +5,7 @@
    "videno": "2026-12-13"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IcEKn.html": {
-   "cena": 165960,
+   "cena": 165360,
    "videno": "2026-12-22"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IhG3W.html": {
@@ -17,7 +17,7 @@
    "videno": "2026-12-04"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ig6Zs.html": {
-   "cena": 176470,
+   "cena": 175832,
    "videno": "2026-12-22"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ijiv3.html": {
@@ -77,7 +77,7 @@
    "videno": "2026-12-15"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ikzke.html": {
-   "cena": 160428,
+   "cena": 159848,
    "videno": "2026-12-22"
   },
   "https://auto.bazos.cz/inzerat/227231707/bmw-rada-1-coupe-120d-zimni-a-letni-sada-kol-servis.php": {
@@ -85,7 +85,7 @@
    "videno": "2026-12-07"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IlGBv.html": {
-   "cena": 164853,
+   "cena": 164257,
    "videno": "2026-12-22"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IllFG.html": {
@@ -97,19 +97,19 @@
    "videno": "2026-12-13"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IlqYy.html": {
-   "cena": 201918,
+   "cena": 201187,
    "videno": "2026-12-22"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IlPvY.html": {
-   "cena": 165406,
+   "cena": 164808,
    "videno": "2026-12-22"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Im3jr.html": {
-   "cena": 171492,
+   "cena": 170872,
    "videno": "2026-12-22"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Im5pp.html": {
-   "cena": 165406,
+   "cena": 164808,
    "videno": "2026-12-22"
   },
   "https://auto.bazos.cz/inzerat/227593696/bmw-e82-123d-coupe.php": {
@@ -244,11 +244,11 @@
   }
  },
  "souhrn": {
-  "kontrola": "22.12.2026 01:25",
-  "vyhovuje": 16,
+  "kontrola": "22.12.2026 14:53",
+  "vyhovuje": 12,
   "nove": 0,
-  "zlevnene": 0,
-  "nejlevnejsi": 157662,
+  "zlevnene": 8,
+  "nejlevnejsi": 159848,
   "chyby": []
  }
 }
