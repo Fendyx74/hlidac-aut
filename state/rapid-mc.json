@@ -99,6 +99,10 @@
   "https://auto.bazos.cz/inzerat/227225866/skoda-rapid-10-tsi-81kw-monte-carlo-keyless-go.php": {
    "cena": 228000,
    "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/228095101/skoda-rapid-montecarlo.php": {
+   "cena": 199000,
+   "videno": "2026-12-23"
   }
  },
  "detaily": {
@@ -207,13 +211,21 @@
    "kw": null,
    "prevodovka": null,
    "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/228095101/skoda-rapid-montecarlo.php": {
+   "popis": "Prodám Škoda Rapid Monte Carlo, 1.0 TSI 81kw . Rok výroby 2018, po výměně oleje pravidelný servis. letní plus zimní sada kol. Xenon led světlomety, Keyless-Go, Tempomat, vyhříváne sedadla, panorama, automatická klimatizace, dva klíče bohatá výbava veškeré další informace na telefonu.",
+   "rok": 2018,
+   "km": null,
+   "kw": 81,
+   "prevodovka": null,
+   "videno": "2026-12-23"
   }
  },
  "souhrn": {
-  "kontrola": "23.12.2026 14:35",
-  "vyhovuje": 11,
-  "nove": 0,
-  "zlevnene": 1,
+  "kontrola": "23.12.2026 23:50",
+  "vyhovuje": 12,
+  "nove": 1,
+  "zlevnene": 0,
   "nejlevnejsi": 150000,
   "chyby": []
  }

@@ -867,6 +867,10 @@
   "https://auto.bazos.cz/inzerat/228069054/skoda-scala-10-tsi-led.php": {
    "cena": 189000,
    "videno": "2026-12-23"
+  },
+  "https://www.autobazar.eu/detail/skoda-scala-16-tdiambition-tempomat/Am2KzzAj22q/": {
+   "cena": 220230,
+   "videno": "2026-12-23"
   }
  },
  "detaily": {
@@ -1736,10 +1740,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "23.12.2026 14:36",
+  "kontrola": "23.12.2026 23:50",
   "vyhovuje": 98,
-  "nove": 0,
-  "zlevnene": 1,
+  "nove": 1,
+  "zlevnene": 0,
   "nejlevnejsi": 162000,
   "chyby": []
  }

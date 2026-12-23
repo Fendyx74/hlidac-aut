@@ -161,8 +161,8 @@
    "videno": "2026-12-09"
   },
   "https://www.autobazar.eu/detail/skoda-fabia-10-junior/AelksiwjlGx/": {
-   "cena": 159160,
-   "videno": "2026-12-21"
+   "cena": 159030,
+   "videno": "2026-12-23"
   },
   "https://www.autobazar.eu/detail/skoda-fabia-12-tsi-sr2maj-po-stk/AeUqVfNL1QE/": {
    "cena": 158340,
@@ -421,7 +421,7 @@
    "videno": "2026-11-30"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211325349": {
-   "cena": 154400,
+   "cena": 160000,
    "videno": "2026-12-23"
   },
   "https://www.sbazar.cz/fbe0457304c72ab388324650742db9b1/detail/234780942-prodam-skoda-fabia": {
@@ -1533,8 +1533,8 @@
    "videno": "2026-12-23"
   },
   "https://www.autobazar.eu/detail/skoda-fabia-iii-10-tsi/Ae9pQ34sVTk/": {
-   "cena": 193059,
-   "videno": "2026-12-18"
+   "cena": 192822,
+   "videno": "2026-12-23"
   },
   "https://www.autobazar.eu/detail/skoda-fabia-3-10-tsi-81-kw/AeUC5EmNw7U/": {
    "cena": 193313,
@@ -1549,8 +1549,8 @@
    "videno": "2026-11-26"
   },
   "https://www.autobazar.eu/detail/skoda-fabia-iii-10-mpi/AeUHfKfFJCPW/": {
-   "cena": 194034,
-   "videno": "2026-12-18"
+   "cena": 193796,
+   "videno": "2026-12-23"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211341741": {
    "cena": 172000,
@@ -1989,7 +1989,7 @@
    "videno": "2026-11-27"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211331991": {
-   "cena": 190500,
+   "cena": 195000,
    "videno": "2026-12-23"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211331508": {
@@ -2673,7 +2673,7 @@
    "videno": "2026-12-23"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211290000": {
-   "cena": 209500,
+   "cena": 220000,
    "videno": "2026-12-23"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211165839": {
@@ -2721,12 +2721,12 @@
    "videno": "2026-12-23"
   },
   "https://www.autobazar.eu/detail/skoda-fabia-12-tsi-lpg/AegrsssO0QNw/": {
-   "cena": 224163,
-   "videno": "2026-12-18"
+   "cena": 223888,
+   "videno": "2026-12-23"
   },
   "https://www.autobazar.eu/detail/skoda-fabia-12-tsi-lpg/AeHGNODXIH7x/": {
-   "cena": 224163,
-   "videno": "2026-12-18"
+   "cena": 223888,
+   "videno": "2026-12-23"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/210408968": {
    "cena": 197000,
@@ -7494,7 +7494,7 @@
   },
   "https://www.sbazar.cz/fbe0457304c72ab388324650742db9b1/detail/236529457-prodam-skoda-fabia": {
    "cena": 164000,
-   "videno": "2026-12-22"
+   "videno": "2026-12-23"
   },
   "https://auto.bazos.cz/inzerat/227317599/skoda-fabia-combi-14-tdipuvod-cr1majtazneklima.php": {
    "cena": 169999,
@@ -11035,6 +11035,74 @@
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211649450": {
    "cena": 229000,
    "videno": "2026-12-23"
+  },
+  "https://www.sbazar.cz/soltova/detail/237028726-skoda-fabia-iii-monte-carlo-10tsi-70kwautklima": {
+   "cena": 159000,
+   "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/228101542/skoda-fabia-3-facelift.php": {
+   "cena": 160000,
+   "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/228097395/skoda-fabia-iii-10-tsi-70-kw-2018-121-000-km.php": {
+   "cena": 169999,
+   "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/228095532/skada-fabia-12-tsi-81kw-2015-combi.php": {
+   "cena": 174000,
+   "videno": "2026-12-23"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211651628": {
+   "cena": 180000,
+   "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/227920486/audi-a3-20tdi103kw6-kvaltbose-hudba.php": {
+   "cena": 185000,
+   "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/228103847/skoda-fabia-iii-12tsi-81kw-joy2017aluvyhrevykameraacc.php": {
+   "cena": 185000,
+   "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/228102263/skoda-fabia-12-tsi-66-kw.php": {
+   "cena": 189900,
+   "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/228101769/skoda-fabia-10-tsi-70-kw-combi.php": {
+   "cena": 189900,
+   "videno": "2026-12-23"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211651169": {
+   "cena": 189900,
+   "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/228095703/skoda-fabia-iii-monte-carlo-12tsi-81kw-6ti-kvalt-panorama.php": {
+   "cena": 209900,
+   "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/228101426/skoda-fabia-10-tsi-70-kwpark-senzory.php": {
+   "cena": 214900,
+   "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/228101851/skoda-fabia-3-12-tsi-66kw-2015-kombi.php": {
+   "cena": 215000,
+   "videno": "2026-12-23"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211651475": {
+   "cena": 218800,
+   "videno": "2026-12-23"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211651220": {
+   "cena": 219000,
+   "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/227438972/skoda-fabia-10tsi-81kw-monte-carlo-cr-2018.php": {
+   "cena": 229999,
+   "videno": "2026-12-23"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211157478": {
+   "cena": 229999,
+   "videno": "2026-12-23"
   }
  },
  "detaily": {
@@ -11692,7 +11760,7 @@
    "km": 248000,
    "kw": 81,
    "prevodovka": "manual",
-   "videno": "2026-12-15"
+   "videno": "2026-12-23"
   },
   "https://www.sbazar.cz/rvavrich/detail/207116824-skoda-fabia-fabie-ii-2-12i-51kw-nova-stk-klimatiz": {
    "popis": "STK do 04/2026\nservisní knížka vedená !!!\nnekuřácké vozidlo\nprvní registrace: 10/2009\nnajeto: 320340km\npalivo: benzín\nmax. výkon: 51Kw\nobjem: 1198ccm\npočet sedadel: 5\nVin : tmbfh65j5a3031607.\nemisní třída: EURO 4\nbarva: černá metalíza\npočet majitelů vozidla: 2\nDeaktivace airbagu spolujezdce\nKlimatizace: Manuální\nLetní a zimní pneu na diskách\nPočet airbagů: 4\nPočet dveří: 5\nPřevodovka: Manuální 5 stupňová\nESP\nABS\nCentrální zamykání\nImobilizér\nEl. ovládání oken\nNastavitelný volant\nPosilovač řízení\nVenkovní teploměr\nAutorádio originální\nAUX\nPalubní počítač\nDělená zadní sedadla\nIsofix\nVýškově nastavitelné sedadlo řidiče\nVýsuvné opěrky hlav\nMlhovky\nDenní svícení\nVyhřívané zadní sklo\nZadní stěrač",
@@ -14796,7 +14864,7 @@
    "km": 172000,
    "kw": 70,
    "prevodovka": "manual",
-   "videno": "2026-12-22"
+   "videno": "2026-12-23"
   },
   "https://www.sbazar.cz/stefanpb/detail/236530384-skoda-fabia-iii-12-tsi-66kw": {
    "popis": "ŠKODA FABIA III. 1.2 TSI 66kw,20.04.2017,154.884km,modrá metalíza,6xairbag,servo,ABS,ESP,digitální klimatizace,vyhřívané sedačky,tempomat,parkovací senzory,dálkový centrál,el.okna+zrcátka,maxidot,multifunkční volant,USB,AUX,orig.autorádio,elektronová kola a další výbava!",
@@ -16869,13 +16937,29 @@
    "kw": 70,
    "prevodovka": "manual",
    "videno": "2026-12-23"
+  },
+  "https://auto.bazos.cz/inzerat/228095703/skoda-fabia-iii-monte-carlo-12tsi-81kw-6ti-kvalt-panorama.php": {
+   "popis": "▪️ Prodám Škoda Fabia 3 1,2 TSI 81KW 4válec, POVEDENÝ MOTOR S ROZVODOVÝM ŘEMENEM !! Manuální 6ti kvaltová převodovka. ▪️ První registrace vozu 11/2015 ▪️ Vozidlo dovezeno z Německa, 100% stav KM psané ve smlouvě + SERVISNÍ PROTOKOLY. ▪️ Perfektní, originální stav vozu!!! Nehavarované. ▪️ CZ STK do 1/2029 ▪️ Najeto 128200KM. Nyní nový olej v motoru a filtry. ▪️ VÝBAVA MONTE CARLO: - Zadní parkovací senzory - Přední mlhovky, LED denní svícení - PANORAMATICKÁ STŘECHA - ABS, ESP - Vyhřívaná přední sedadla - Tempomat - Originál 17\"\"alu kola s letním obutím 7mm - Originál rádio s AUX,USB - KLIMA - PLNĚ FUNKČNÍ!! - 2x Isofix - Tempomat a omezovač rychlosti LIM + front assist - 2x EL.okna + zrcátka - Start stop systém - Centrál na dálku, 2x klíč.... ▪️K vidění a prodeji v Rychnově nad Kněžnou. Vůz je čistý, suchý a neomrzlý – prohlídka probíhá pohodlně ve vnitřních prostorách včetně kontroly podvozku na zvedáku. ▪️ Obchodem s vozidly se zabývám již od roku 2003. Hlavním cílem je nákup a prodej vozidel s jasným původem a poctivým nájezdem KM.",
+   "rok": null,
+   "km": 128200,
+   "kw": 81,
+   "prevodovka": "manual",
+   "videno": "2026-12-23"
+  },
+  "https://www.sbazar.cz/soltova/detail/237028726-skoda-fabia-iii-monte-carlo-10tsi-70kwautklima": {
+   "popis": "Škoda Fabia III MONTE CARLO 1.0TSi 70kW, rok 10/2017, najeto 219 506km, pravidelně servisované, pravidelně vedená servisní knížka, stk do 08/2028 !!!\n\nVýbava:\n7x airbag, el.okna, el.zrcátka + vyhřívané, nastavitelné sedačky + volant, tempomat, palubní počítač, abs, esp, originální rádio, usb, aux, automatická klimatizace, denní svícení LED, dělené zadní sedačky, centrální zamykání na dálku, deaktivace airbagu u spolujezdce, mlhovky, tonované skla, senzor deště, senzor světel, zadní stěrač, alu kola",
+   "rok": 2017,
+   "km": 219506,
+   "kw": 70,
+   "prevodovka": null,
+   "videno": "2026-12-23"
   }
  },
  "souhrn": {
-  "kontrola": "23.12.2026 14:36",
-  "vyhovuje": 1069,
-  "nove": 22,
-  "zlevnene": 6,
+  "kontrola": "23.12.2026 23:51",
+  "vyhovuje": 1081,
+  "nove": 9,
+  "zlevnene": 5,
   "nejlevnejsi": 150000,
   "chyby": []
  }
