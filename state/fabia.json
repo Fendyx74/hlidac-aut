@@ -5845,7 +5845,7 @@
    "videno": "2026-12-19"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211513512": {
-   "cena": 220700,
+   "cena": 230000,
    "videno": "2026-12-24"
   },
   "https://auto.bazos.cz/inzerat/226943740/skoda-fabia-iii-12tsi-81kwstyle1majitelpanoramaalu.php": {
@@ -7445,7 +7445,7 @@
    "videno": "2026-12-24"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211565048": {
-   "cena": 224990,
+   "cena": 209990,
    "videno": "2026-12-24"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211564901": {
@@ -11139,6 +11139,30 @@
   "https://auto.bazos.cz/inzerat/228111305/skoda-fabia-10-hatchback-52023klimaledtempoma.php": {
    "cena": 209000,
    "videno": "2026-12-24"
+  },
+  "https://auto.bazos.cz/inzerat/228119699/skoda-fabia-ambition-10-tsi-70kw-2018.php": {
+   "cena": 169000,
+   "videno": "2026-12-24"
+  },
+  "https://auto.bazos.cz/inzerat/228122637/skoda-fabia-12-tsi-66-kw.php": {
+   "cena": 189900,
+   "videno": "2026-12-24"
+  },
+  "https://auto.bazos.cz/inzerat/228122406/skoda-fabia-10-tsi-70-kw-combi.php": {
+   "cena": 189900,
+   "videno": "2026-12-24"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211652786": {
+   "cena": 190000,
+   "videno": "2026-12-24"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211653143": {
+   "cena": 199800,
+   "videno": "2026-12-24"
+  },
+  "https://auto.bazos.cz/inzerat/228122272/skoda-fabia-10-tsi-70-kwpark-senzory.php": {
+   "cena": 214900,
+   "videno": "2026-12-24"
   }
  },
  "detaily": {
@@ -11332,7 +11356,7 @@
    "km": 348373,
    "kw": 74,
    "prevodovka": "manual",
-   "videno": "2026-12-23"
+   "videno": "2026-12-24"
   },
   "https://www.sbazar.cz/EliskaFik/detail/235334067-skoda-fabie-ii": {
    "popis": "Fabie 2 \n1.2 HTP \nZachovalý stav\nNajeto 98 xxx km \nPneu na zimu i léto \n Vyhřívané sedadla\nAutomaticka klimatizace \nParkovací senzory.\nJsem druhy majitel, kupované v Rakousku. \nVsechny papiry a kniha k dispozici. \nDuvod prodeje auta je koupě většiho.",
@@ -16997,13 +17021,21 @@
    "kw": 70,
    "prevodovka": "manual",
    "videno": "2026-12-24"
+  },
+  "https://auto.bazos.cz/inzerat/228121152/zavodni-special-skoda-fabia-19-tdi.php": {
+   "popis": "Prodám závodní fabii výkon cca 250 koní převodovka 6 kvalt bez samosvoru rám vnd velké brzdy tlumiče HP sporting s baňkami velká ATL nádrž pedalovka trubková ramena na unibalu rozšířené nápravy pancéřové hadice auto bylo dlouho odstavené je potřeba celková kontrola + teče řízení",
+   "rok": null,
+   "km": null,
+   "kw": null,
+   "prevodovka": null,
+   "videno": "2026-12-24"
   }
  },
  "souhrn": {
-  "kontrola": "24.12.2026 14:42",
-  "vyhovuje": 1081,
-  "nove": 8,
-  "zlevnene": 0,
+  "kontrola": "24.12.2026 23:47",
+  "vyhovuje": 1083,
+  "nove": 3,
+  "zlevnene": 1,
   "nejlevnejsi": 150000,
   "chyby": []
  }

@@ -395,6 +395,10 @@
   "https://auto.bazos.cz/inzerat/228109571/audi-tt-20-tfsi.php": {
    "cena": null,
    "videno": "2026-12-24"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/audi-tt-ID6In9cD.html": {
+   "cena": 165660,
+   "videno": "2026-12-24"
   }
  },
  "detaily": {
@@ -704,7 +708,7 @@
   }
  },
  "souhrn": {
-  "kontrola": "24.12.2026 14:43",
+  "kontrola": "24.12.2026 23:48",
   "vyhovuje": 39,
   "nove": 1,
   "zlevnene": 0,
