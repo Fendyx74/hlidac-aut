@@ -118,11 +118,11 @@
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6Im8N5.html": {
    "cena": 157377,
-   "videno": "2026-12-24"
+   "videno": "2026-12-25"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6ImlnY.html": {
    "cena": 157377,
-   "videno": "2026-12-24"
+   "videno": "2026-12-25"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6ImIhw.html": {
    "cena": 157108,
@@ -232,11 +232,11 @@
   }
  },
  "souhrn": {
-  "kontrola": "25.12.2026 14:34",
-  "vyhovuje": 12,
+  "kontrola": "25.12.2026 23:46",
+  "vyhovuje": 14,
   "nove": 0,
   "zlevnene": 0,
-  "nejlevnejsi": 160138,
+  "nejlevnejsi": 157377,
   "chyby": []
  }
 }

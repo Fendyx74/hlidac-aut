@@ -962,7 +962,7 @@
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211358322": {
    "cena": 180000,
-   "videno": "2026-12-12"
+   "videno": "2026-12-25"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211339551": {
    "cena": 180000,
@@ -2198,7 +2198,7 @@
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211192128": {
    "cena": 210000,
-   "videno": "2026-12-20"
+   "videno": "2026-12-25"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211240187": {
    "cena": 210000,
@@ -2533,7 +2533,7 @@
    "videno": "2026-12-07"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211403994": {
-   "cena": 213400,
+   "cena": 220000,
    "videno": "2026-12-25"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211397898": {
@@ -4001,8 +4001,8 @@
    "videno": "2026-11-25"
   },
   "https://www.autobazar.eu/detail/skoda-fabia-12-tsi-cr1maj-park-senzory/AmJ0hqGpu7b/": {
-   "cena": 182500,
-   "videno": "2026-12-13"
+   "cena": 178631,
+   "videno": "2026-12-25"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211462971": {
    "cena": 179900,
@@ -4694,7 +4694,7 @@
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211486296": {
    "cena": 189000,
-   "videno": "2026-12-04"
+   "videno": "2026-12-25"
   },
   "https://www.sbazar.cz/carmaster.trinec/detail/236052823-skoda-fabia-combi-10-tsi-70-kw-puvod-cr": {
    "cena": 189000,
@@ -5801,7 +5801,7 @@
    "videno": "2026-12-25"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211523610": {
-   "cena": 221100,
+   "cena": 230000,
    "videno": "2026-12-25"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211522560": {
@@ -6598,7 +6598,7 @@
   },
   "https://auto.bazos.cz/inzerat/227195821/skoda-fabia-12tsijoydigi-klimasenzory.php": {
    "cena": 189000,
-   "videno": "2026-12-24"
+   "videno": "2026-12-25"
   },
   "https://auto.bazos.cz/inzerat/227181550/skoda-fabia-10-mpi44kwklima6xairbagbckoupeno-nove-v-cr.php": {
    "cena": 189000,
@@ -7945,7 +7945,7 @@
    "videno": "2026-12-25"
   },
   "https://auto.bazos.cz/inzerat/227504268/skoda-fabia-2016-120000km.php": {
-   "cena": 150000,
+   "cena": 160000,
    "videno": "2026-12-25"
   },
   "https://www.sbazar.cz/soltova/detail/236641447-skoda-fabia-iii-monte-carlo-10tsi-70kwautklima": {
@@ -10481,7 +10481,7 @@
    "videno": "2026-12-24"
   },
   "https://auto.bazos.cz/inzerat/228051567/skoda-fabia-kombi-10-tsi-cz-dph-vyhrev-auto-klima.php": {
-   "cena": 199000,
+   "cena": 172800,
    "videno": "2026-12-25"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211644569": {
@@ -10954,6 +10954,66 @@
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211653542": {
    "cena": 201000,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228142647/skoda-fabia-10-tsi-combi-rv2020-70-kw-koupeno-v-cr.php": {
+   "cena": 169900,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228142862/skoda-fabia-12-tsi-combi-rv2015-66-kw-serviska.php": {
+   "cena": 174900,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228142885/skoda-fabia-12-tsi-combi-rv2016-81-kw-6-rychlosti.php": {
+   "cena": 179900,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228151311/skoda-fabia-12-tsi-66-kw.php": {
+   "cena": 189900,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228150858/skoda-fabia-10-tsi-70-kw-combi.php": {
+   "cena": 189900,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228142617/skoda-fabia-10-tsi-rv2019-70-kw-koupeno-v-cr.php": {
+   "cena": 189900,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228149446/skoda-fabia-3-combi-mpi-2017.php": {
+   "cena": 199000,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228147262/skoda-fabia-iv-10-tsi-70-kw-2022-stk-062028.php": {
+   "cena": 199000,
+   "videno": "2026-12-25"
+  },
+  "https://www.sbazar.cz/au.to.cz/detail/237058081-skoda-fabia-iv-10-tsi-70-kw-2022-stk-062028": {
+   "cena": 199000,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228142662/skoda-fabia-10-tsi-combi-rv2018-81-kw-elserviska.php": {
+   "cena": 199900,
+   "videno": "2026-12-25"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/fabia/211653824": {
+   "cena": 199900,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228144466/skoda-fabia-iii-joy-12-tsi-81kw-rv-2015.php": {
+   "cena": 199999,
+   "videno": "2026-12-25"
+  },
+  "https://www.autobazar.eu/detail/skoda-fabia-12-tsi/Am5Lv4GxYGU/": {
+   "cena": 200654,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228150321/skoda-fabia-10-tsi-70-kwpark-senzory.php": {
+   "cena": 214900,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228153143/skoda-fabia-10tsi-70kwstyle-plus-cr-dph-1maj-nehava.php": {
+   "cena": 225000,
    "videno": "2026-12-25"
   }
  },
@@ -11532,7 +11592,7 @@
    "km": 54550,
    "kw": 55,
    "prevodovka": null,
-   "videno": "2026-12-02"
+   "videno": "2026-12-25"
   },
   "https://www.sbazar.cz/jahoda.miroslav/detail/234789771-sfabia-iiiflhb10tsi-72021naj66tiskm-dph": {
    "popis": "Škoda Fabia III.facelift (HB)1,0TSi(70 kW)ActivePlus-ČR,do prov.-7/2021.Najeto66 tis.km-servis.historie z datab.ŠKODA AUTO a.s.,(ELSA)=Garance ujetých km!Řádně ukončený leasing.CLIMATIC,15 kola s origin.velkoploš.kryty,NEHAVAROVÁNO!Odpočet DPH!\nPrůměrná spotřeba: 5,2 l/100km.Výkon:70 kW96 PS(plní EURO 6)rozvod.řemnen.Komplet \nV provozu od: 7/2021.STK+ME: do 7/2027.Servis.knížka(elektronic.): pouze autoriz.ŠKODA-posl.olej.servis v 65.728 km(8/2026)-mot.olej+filtry+zap.svíčky.-6x airbag,ABS,),poloautomatic.klima CLIMATIC,originál infotainment SWING(6,5 bar.dotyk.display)+hf sada ŠKODA BT,USB,centrál-d.o.(velký klíč jako Octavia III.), palubní počítač-MFA),DAB-digit.radiopříjem, děl.zad.sedadla,el.ovlád.oken vpředu,el.ovlád.vyhřív.zrcátek,světlomety halogen.(H7),automat.den.svícení-LED diody pod halogen.světlomety,\"EASY LIGHT ASSISTANT\" autom.spín.světel,\"Comming/Leaving home\"pro den.svícení,protiprokluz(ASR),elektron.stabiliz.podvozku(ESP),elektron.imobilizér,aist.rozjezdu do kopce, vypínatel.airbag spolujezdce,dekorač.obložení\"BASKET NARBE BLACK\",výšk.nastavit.sedač.řidiče, vouramenný kožený volant nastavitelný ve 2 osách,otáčkoměr,mřížka chladiče s chrom.lištou,plní EURO 6, servoříz.s progresiv.účinkem,tónovaná skla,venk.teploměr,stěrač 5.dveří s ostřikovačem,2x ISOFIX-upevnění děts.sedaček vzadu,zvuk.signalizace nezapn.bezpečnost.pásů,originál tkané koberce,START-STOP systém(vypínat.)s rekuperací,senzor rozdíln.tlaku v pneu,střeš.anténa,síťový program pro upevn.nákladu v kufru,malý kožený paket(volant,řadící páka,ruční brzda),originál 15 kola s pneu-DUNLOP-185/60 R15 84H +originál velkoploš.kryty kol,komplet povinná výbava,plnohodnotná rezerva 15(plech)+hever.CEBIA (Autotracer)-k dispozici!Vozidlo je v záruce od ŠKODA AUTO a.s.,do 7/2033 na neprorezivění!Oba klíče+komplet dokumentace!Prodejní cena bez DPH-198.339,-Kč .Více foto na e-mail(WhatsApp)!",
@@ -12172,7 +12232,7 @@
    "km": null,
    "kw": null,
    "prevodovka": null,
-   "videno": "2026-12-04"
+   "videno": "2026-12-25"
   },
   "https://www.sbazar.cz/karlos1969/detail/234885726-skoda-fabia-14tdi-dsg": {
    "popis": "Prodám Škoda Fabia 1,4TDi 66kW r.v.2016 najeto 246 tis.km. Koupeno v ČR, možný odpočet DPH. Vůz ve velmi dobrém stavu pravidelně servisován. Nadstandardní výbava.",
@@ -16733,13 +16793,77 @@
    "kw": 70,
    "prevodovka": "manual",
    "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228153143/skoda-fabia-10tsi-70kwstyle-plus-cr-dph-1maj-nehava.php": {
+   "popis": "+++VOZIDLO PŮVODEM ČR+++VEDENÁ SERVISNÍ KNIHA+++MOŽNÝ ODPOČET DPH+++VÝBAVA STYLE PLUS+++PROTOKOL CEBIA BEZ POŠKOZENÍ+++ANDROID AUTO+++APPLECAR PLAY+++MIRROR LINK+++PARKOVACÍ SENZORY + PARKOVACÍ KAMERA+++ V provozu od: 5/2021 Karosérie: Kombi Barva: Modrá, Metalíza Klimatizace: Automatická Počet airbagů: 6 Počet dveří: 5 Počet míst: 5 Palivo: Benzín Objem: 999 ccm Výkon: 70 kW (95 koní) Převodovka: Manuální Převodový stupeň: 5 stupňová Pohon: Pohon předních kol Serv. knížka: Ano Země původu: Česká republika STK: 5/2027 VIN: TMBJP6NJ4MZ098665 Najeto: 148040 km",
+   "rok": 2021,
+   "km": 148040,
+   "kw": 70,
+   "prevodovka": "manual",
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228147262/skoda-fabia-iv-10-tsi-70-kw-2022-stk-062028.php": {
+   "popis": "AUTOBAZARY A PRODEJCI NEVOLAT! POUZE PRODEJ! Nabízím k prodeji Škodu Fabia IV Ambiente s benzínovým motorem 1.0 TSI o výkonu 70 kW (95 k) a manuální převodovkou. ZÁKLADNÍ ÚDAJE Rok výroby: 2022 Motor: 1.0 TSI / 70 kW (95 k) Palivo: benzín Převodovka: manuální Najeto: 195 000 km Výbava: Ambiente STK do 06/2028 VÝBAVA Manuální klimatizace Centrální zamykání s dálkovým ovládáním Elektrická přední okna Elektricky nastavitelná a vyhřívaná zrcátka Výškově nastavitelné sedadlo řidiče Nastavitelný volant Palubní počítač Bluetooth handsfree USB-C konektory DAB digitální rádio SmartLink  Apple CarPlay / Android Auto Front Assist Lane Assist Detekce únavy řidiče ABS, ESP, ASR ISOFIX Crystal Lighting  přední světlomety LED zadní světla SERVIS A STAV Nové zimní pneumatiky Letní pneumatiky na jednu sezonu 11/2026  olejový servis Prodej možný i během vánočních svátků. Pokud nezvedám telefon, napište SMS, ozvu se zpět. Rychlé jednání dohoda.",
+   "rok": 2022,
+   "km": 195000,
+   "kw": 70,
+   "prevodovka": "manual",
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228142885/skoda-fabia-12-tsi-combi-rv2016-81-kw-6-rychlosti.php": {
+   "popis": "Najeto:124 000 km klimatizace Bezpečnostní systémy: ABS, ESP, Protiprokluzový systém kol (ASR) Asistenční systémy: Asistent rozjezdu do kopce, Parkovací senzory, Tempomat, Parkovací senzory zadní Zabezpečení vozidla: Centrální zamykání, Dálkové centrální zamykání, Imobilizér Vnitřní výbava a komfort: El. ovládání oken, El. ovládání zrcátek, Multifunkční volant, Nastavitelný volant, Posilovač řízení, Otáčkoměr Palubní systémy a konektivita: Autorádio, Originální autorádio, Palubní počítač, USB, Vstup paměťové karty, AUX Sedadla: Vyhřívaná sedadla, Výškově nastavitelná sedadla, Výškově nastavitelné sedadlo řidiče Světelná technika: Automatické svícení, Mlhovky Vnější výbava: Litá kola, Tónovaná skla, Zadní stěrač, Rezervní kolo Vin:TMBJN6NJ5HZ087489 STK:10/2028",
+   "rok": null,
+   "km": 124000,
+   "kw": 81,
+   "prevodovka": null,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228142862/skoda-fabia-12-tsi-combi-rv2015-66-kw-serviska.php": {
+   "popis": "Najeto:172 000 km klimatizace Bezpečnostní systémy: ABS, ESP, Protiprokluzový systém kol (ASR) Asistenční systémy: Asistent rozjezdu do kopce, Parkovací senzory, Tempomat, Parkovací senzory zadní Zabezpečení vozidla: Centrální zamykání, Dálkové centrální zamykání, Imobilizér Vnitřní výbava a komfort: El. ovládání oken, El. ovládání zrcátek, Multifunkční volant, Nastavitelný volant, Posilovač řízení, Venkovní teploměr, Vyhřívaná zrcátka, Otáčkoměr Palubní systémy a konektivita: Autorádio, Originální autorádio, Palubní počítač, AUX Sedadla: Vyhřívaná sedadla, Výškově nastavitelná sedadla, Výškově nastavitelné sedadlo řidiče Vnější výbava: Litá kola, Tónovaná skla, Zadní stěrač Vin:TMBJM6NJXFZ026574 STK:2/2027",
+   "rok": null,
+   "km": 172000,
+   "kw": 66,
+   "prevodovka": null,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228142662/skoda-fabia-10-tsi-combi-rv2018-81-kw-elserviska.php": {
+   "popis": "Najeto:47 000 km (6 rychlosí) klimatizace Bezpečnostní systémy: ABS, Elektronická uzávěrka diferenciálu (EDS), ESP, Nouzové brždění, Protiprokluzový systém kol (ASR) Asistenční systémy: Parkovací senzory, Tempomat, Parkovací senzory zadní Zabezpečení vozidla: Centrální zamykání, Dálkové centrální zamykání Vnitřní výbava a komfort: Bezklíčkové ovládání, Deaktivace airbagu spolujezdce, El. ovládání oken, El. ovládání zrcátek, Elektrochromatické vnitřní zpětné zrcátko, Multifunkční volant, Nastavitelný volant, Posilovač řízení, Senzor tlaku v pneumatikách, Venkovní teploměr, Vyhřívaná zrcátka, Otáčkoměr Palubní systémy a konektivita: Autorádio, Originální autorádio, Palubní počítač, USB, Vstup paměťové karty Sedadla: Dělená zadní sedadla, Isofix, Nastavitelná sedadla, Příprava pro isofix, Výškově nastavitelná sedadla, Výškově nastavitelné sedadlo řidiče Světelná technika: LED denní svícení, Mlhovky Vnější výbava: Litá kola, Střešní nosič, Tónovaná skla, Zadní stěrač Pohon a podvozek: Start/Stop systém Vin:TMBJR6NJ8JZ089182",
+   "rok": null,
+   "km": 47000,
+   "kw": 81,
+   "prevodovka": null,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228142647/skoda-fabia-10-tsi-combi-rv2020-70-kw-koupeno-v-cr.php": {
+   "popis": "Najeto:89 000 km klimatizace Bezpečnostní systémy: ABS, Elektronická uzávěrka diferenciálu (EDS), ESP, Protiprokluzový systém kol (ASR) Asistenční systémy: Parkovací senzory, Tempomat, Parkovací senzory zadní Zabezpečení vozidla: Centrální zamykání, Dálkové centrální zamykání Vnitřní výbava a komfort: Deaktivace airbagu spolujezdce, El. ovládání oken, El. ovládání zrcátek, Nastavitelný volant, Posilovač řízení, Senzor tlaku v pneumatikách, Venkovní teploměr, Vyhřívaná zrcátka, Otáčkoměr Palubní systémy a konektivita: Autorádio, Originální autorádio, Palubní počítač Sedadla: Dělená zadní sedadla, Isofix, Nastavitelná sedadla, Příprava pro isofix, Výškově nastavitelné sedadlo řidiče Světelná technika: LED denní svícení Vnější výbava: Střešní nosič, Tónovaná skla, Zadní stěrač Pohon a podvozek: Start/Stop systém Vin:TMBJP6NJ7LZ102125 STK:11/2027",
+   "rok": null,
+   "km": 89000,
+   "kw": 70,
+   "prevodovka": null,
+   "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228142617/skoda-fabia-10-tsi-rv2019-70-kw-koupeno-v-cr.php": {
+   "popis": "Najeto:64 000 km klimatizace Bezpečnostní systémy: ABS, Elektronická uzávěrka diferenciálu (EDS), ESP, Nouzové brždění, Protiprokluzový systém kol (ASR) Asistenční systémy: Tempomat Zabezpečení vozidla: Centrální zamykání, Dálkové centrální zamykání Vnitřní výbava a komfort: Deaktivace airbagu spolujezdce, El. ovládání oken, El. ovládání zrcátek, Nastavitelný volant, Posilovač řízení, Senzor tlaku v pneumatikách, Venkovní teploměr, Vyhřívaná zrcátka, Otáčkoměr Palubní systémy a konektivita: Autorádio, Dotykové ovládání palubního počítače, Originální autorádio, Palubní počítač Sedadla: Dělená zadní sedadla, Isofix, Nastavitelná sedadla, Příprava pro isofix, Výškově nastavitelná sedadla, Výškově nastavitelné sedadlo řidiče Světelná technika: LED denní svícení, Mlhovky Vnější výbava: Litá kola, Střešní nosič, Tažné zařízení, Zadní stěrač Pohon a podvozek: Start/Stop systém Vin:TMBJP6NJ2LZ059720",
+   "rok": null,
+   "km": 64000,
+   "kw": 70,
+   "prevodovka": null,
+   "videno": "2026-12-25"
+  },
+  "https://www.sbazar.cz/au.to.cz/detail/237058081-skoda-fabia-iv-10-tsi-70-kw-2022-stk-062028": {
+   "popis": "AUTOBAZARY A PRODEJCI NEVOLAT! POUZE PRODEJ!\n\nNabízím k prodeji Škodu Fabia IV Ambiente s benzínovým motorem 1.0 TSI o výkonu 70 kW (95 k) a manuální převodovkou.\n\nZÁKLADNÍ ÚDAJE\n\nRok výroby: 2022\n\nMotor: 1.0 TSI / 70 kW (95 k)\n\nPalivo: benzín\n\nPřevodovka: manuální\n\nNajeto: 195 000 km\n\nVýbava: Ambiente\n\nSTK do 06/2028\n\nVÝBAVA\n\nManuální klimatizace\n\nCentrální zamykání s dálkovým ovládáním\n\nElektrická přední okna\n\nElektricky nastavitelná a vyhřívaná zrcátka\n\nVýškově nastavitelné sedadlo řidiče\n\nNastavitelný volant\n\nPalubní počítač\n\nBluetooth handsfree\n\nUSB-C konektory\n\nDAB digitální rádio\n\nSmartLink  Apple CarPlay / Android Auto\n\nFront Assist\n\nLane Assist\n\nDetekce únavy řidiče\n\nABS, ESP, ASR\n\nISOFIX\n\nCrystal Lighting  přední světlomety\n\nLED zadní světla\n\nSERVIS A STAV\n\nNové zimní pneumatiky\n\nLetní pneumatiky na jednu sezonu\n\n11/2026  olejový servis\n\nProdej možný i během vánočních svátků. Pokud nezvedám telefon, napište SMS, ozvu se zpět. Rychlé jednání dohoda.",
+   "rok": 2022,
+   "km": 195000,
+   "kw": 70,
+   "prevodovka": "manual",
+   "videno": "2026-12-25"
   }
  },
  "souhrn": {
-  "kontrola": "25.12.2026 14:34",
-  "vyhovuje": 1084,
-  "nove": 7,
-  "zlevnene": 6,
+  "kontrola": "25.12.2026 23:46",
+  "vyhovuje": 1090,
+  "nove": 6,
+  "zlevnene": 2,
   "nejlevnejsi": 150000,
   "chyby": []
  }

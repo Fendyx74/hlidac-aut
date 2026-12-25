@@ -330,11 +330,11 @@
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-OLX_ID6Im1yf.html": {
    "cena": 159033,
-   "videno": "2026-12-24"
+   "videno": "2026-12-25"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-OLX_ID6Ilmn5.html": {
    "cena": 165654,
-   "videno": "2026-12-24"
+   "videno": "2026-12-25"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-OLX_ID6IlwON.html": {
    "cena": 164880,
@@ -350,7 +350,7 @@
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-OLX_ID6ImGyb.html": {
    "cena": 192717,
-   "videno": "2026-12-24"
+   "videno": "2026-12-25"
   },
   "https://www.sauto.cz/osobni/detail/bmw/rada-3/211629515": {
    "cena": 209000,
@@ -680,8 +680,8 @@
   }
  },
  "souhrn": {
-  "kontrola": "25.12.2026 14:34",
-  "vyhovuje": 35,
+  "kontrola": "25.12.2026 23:46",
+  "vyhovuje": 37,
   "nove": 0,
   "zlevnene": 0,
   "nejlevnejsi": 151855,

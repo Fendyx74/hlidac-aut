@@ -241,7 +241,7 @@
    "videno": "2026-12-25"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-ID6IeH1E.html": {
-   "cena": 159033,
+   "cena": 158481,
    "videno": "2026-12-25"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-ID6IhhCw.html": {
@@ -266,11 +266,11 @@
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-OLX_ID6IlCMS.html": {
    "cena": 154616,
-   "videno": "2026-12-24"
+   "videno": "2026-12-25"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-OLX_ID6IljVm.html": {
    "cena": 203761,
-   "videno": "2026-12-24"
+   "videno": "2026-12-25"
   },
   "https://auto.bazos.cz/inzerat/227498701/audi-tt-s-line-20tfsi-147kw-chip.php": {
    "cena": 150000,
@@ -282,7 +282,7 @@
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-OLX_ID6IlX90.html": {
    "cena": 154616,
-   "videno": "2026-12-24"
+   "videno": "2026-12-25"
   },
   "https://www.sauto.cz/osobni/detail/audi/tt/210562337": {
    "cena": 229900,
@@ -326,7 +326,7 @@
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-OLX_ID6Im3o7.html": {
    "cena": 165654,
-   "videno": "2026-12-24"
+   "videno": "2026-12-25"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-OLX_ID6ImkpN.html": {
    "cena": 162899,
@@ -696,10 +696,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "25.12.2026 14:35",
-  "vyhovuje": 34,
+  "kontrola": "25.12.2026 23:47",
+  "vyhovuje": 38,
   "nove": 0,
-  "zlevnene": 0,
+  "zlevnene": 1,
   "nejlevnejsi": 150000,
   "chyby": []
  }

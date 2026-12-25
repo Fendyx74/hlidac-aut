@@ -859,6 +859,10 @@
   "https://auto.bazos.cz/inzerat/228118973/skoda-scala-2022-10-tsi-ambition-126-565-km.php": {
    "cena": null,
    "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228143687/skoda-scala-10-tsi-rv2019-85-kw-6-rychelserviska-cr.php": {
+   "cena": 229900,
+   "videno": "2026-12-25"
   }
  },
  "detaily": {
@@ -1709,13 +1713,21 @@
    "kw": null,
    "prevodovka": null,
    "videno": "2026-12-25"
+  },
+  "https://auto.bazos.cz/inzerat/228143687/skoda-scala-10-tsi-rv2019-85-kw-6-rychelserviska-cr.php": {
+   "popis": "Najeto:135 000 km klimatizace Bezpečnostní systémy: ABS, Elektronická uzávěrka diferenciálu (EDS), ESP, Nouzové brždění, Protiprokluzový systém kol (ASR), Sledování jízdního pruhu Asistenční systémy: Asistent rozjezdu do kopce, Tempomat Zabezpečení vozidla: Centrální zamykání, Dálkové centrální zamykání Vnitřní výbava a komfort: Ambientní LED osvětlení interiéru, Deaktivace airbagu spolujezdce, El. ovládání oken, El. ovládání zrcátek, Nastavitelný volant, Posilovač řízení, Senzor tlaku v pneumatikách, Venkovní teploměr, Vyhřívaná zrcátka, Otáčkoměr Palubní systémy a konektivita: Autorádio, Dotykové ovládání palubního počítače, Originální autorádio, Palubní počítač, USB, Vstup paměťové karty Sedadla: Dělená zadní sedadla, Isofix, Nastavitelná sedadla, Příprava pro isofix, Výškově nastavitelná sedadla, Výškově nastavitelné sedadlo řidiče Světelná technika: LED adaptivní světlomety, LED denní svícení, LED světlomety plnohodnotné, Mlhovky Vnější výbava: Dojezdové rezervní kolo, Litá kola, Tónovaná skla, Zadní stěrač Pohon a podvozek: Start/Stop systém Vin:TMBER6NW3K3020496 stk:2/2028 1.Majitel Koupeno v ČR jako nové.",
+   "rok": null,
+   "km": 135000,
+   "kw": 85,
+   "prevodovka": null,
+   "videno": "2026-12-25"
   }
  },
  "souhrn": {
-  "kontrola": "25.12.2026 14:33",
+  "kontrola": "25.12.2026 23:45",
   "vyhovuje": 97,
   "nove": 0,
-  "zlevnene": 1,
+  "zlevnene": 0,
   "nejlevnejsi": 162000,
   "chyby": []
  }
