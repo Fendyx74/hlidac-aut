@@ -863,6 +863,18 @@
   "https://www.sbazar.cz/autotsimportbrno/detail/235121850-skoda-scala-16tdi-115ps-6r-style-led-stk": {
    "cena": 228000,
    "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228180244/skoda-scala-style-15tsi-110kw-dsg-rv22021-odpocet-dph.php": {
+   "cena": 215000,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228185245/skoda-scala-10tsi-70kw-ambition-nove-v-cr.php": {
+   "cena": 225000,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228051869/skoda-scala-16tdi-115ps-6r-style-led-stk.php": {
+   "cena": 228000,
+   "videno": "2026-12-26"
   }
  },
  "detaily": {
@@ -1713,12 +1725,20 @@
    "kw": 85,
    "prevodovka": null,
    "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228185245/skoda-scala-10tsi-70kw-ambition-nove-v-cr.php": {
+   "popis": "ŠKODA SCALA 1.0TSI 70kW AMBITION+ BENZÍN, MODEL 2023, UVEDENÍ DO PROVOZU 08.12.2022. VOZIDLO PO 1.MAJITELI S PRAVIDELNOU SERVISNÍ HISTORIÍ. PRO VÍCE INFORMACÍ VOLEJTE 602227340. První registrace: 12/2022 Rok výroby: 2022 STK: 12/2026 Stav tachometru: 141 000 km Palivo: Benzín Objem: 999 ccm Výkon: 70 kW Převodovka: Manuální Karoserie: Hatchback Země původu: Česká republika Barva: Bílá Servisní knížka Výbava: ABS, Airbag 6x, Android Auto, Apple Car Play, Asistent rozjezdu do kopce, Automatické svícení, Dálkové centrální zamykání, Deaktivace airbagu spolujezdce, Dělená zadní sedadla, Digitální příjem rádia (DAB), El. ovládání oken, El. ovládání zrcátek, ESP, Imobilizér, Isofix, Klimatizace man. , LED denní svícení, LED světlomety plnohodnotné, Mlhovky, Mobilní připojení, Nastavitelný volant, Nouzové brždění, Originální autorádio, Palubní počítač, Protiprokluzový systém kol (ASR), Senzor stěračů, Senzor tlaku v pneumatikách, Sledování jízdního pruhu, Start/Stop systém, Tempomat, Tónovaná skla, USB, Venkovní teploměr, Vyhřívaná zrcátka, Výškově nastavitelná sedadla Cena s DPH: 225.000Kc(Cena bez DPH:185.950Kc) PŮVOD VOZIDLA -- - VOZIDLO PO 1. MAJITELI - KOMPLETNÍ SERVISNÍ HISTORIE -- ZÁRUKY -- - GARANCE NAJETÝCH KILOMETRŮ - MOŽNOST SJEDNÁNÍ ZÁRUKY AŽ NA 36 MĚSÍCŮ NA MECHANICKÉ I ELEKTRICKÉ PORUCHY. -- ? KDE NÁS NAJDETE ? -- VE STARÉM MĚSTĚ U BRUNTÁLU - PRAHA 280 km 3h30 minut - BRNO 134 km 1h30 minut - OLOMOUC 55 km 55 minut - OSTRAVA 70 km 1h 12 minut - OTEVÍRACÍ DOBA -- - PO - PÁ 8:00 - 17:00 - SOBOTY A NEDĚLE NA PŘÁNÍ ZÁKAZNÍKA",
+   "rok": 2023,
+   "km": 141000,
+   "kw": 70,
+   "prevodovka": "manual",
+   "videno": "2026-12-26"
   }
  },
  "souhrn": {
-  "kontrola": "26.12.2026 13:51",
-  "vyhovuje": 97,
-  "nove": 3,
+  "kontrola": "26.12.2026 22:41",
+  "vyhovuje": 99,
+  "nove": 2,
   "zlevnene": 0,
   "nejlevnejsi": 162000,
   "chyby": []

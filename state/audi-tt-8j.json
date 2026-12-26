@@ -33,8 +33,8 @@
    "videno": "2026-12-04"
   },
   "https://www.sauto.cz/osobni/detail/audi/tt/210903636": {
-   "cena": 170000,
-   "videno": "2026-12-04"
+   "cena": 150000,
+   "videno": "2026-12-26"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-ID6IiQ5c.html": {
    "cena": 174429,
@@ -696,8 +696,8 @@
   }
  },
  "souhrn": {
-  "kontrola": "26.12.2026 13:53",
-  "vyhovuje": 34,
+  "kontrola": "26.12.2026 22:43",
+  "vyhovuje": 35,
   "nove": 0,
   "zlevnene": 1,
   "nejlevnejsi": 150000,

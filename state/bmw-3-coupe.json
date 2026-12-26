@@ -371,6 +371,10 @@
   "https://auto.bazos.cz/inzerat/228118723/bmw-e92-330xd.php": {
    "cena": 159000,
    "videno": "2026-12-26"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6Inc6a.html": {
+   "cena": 193270,
+   "videno": "2026-12-26"
   }
  },
  "detaily": {
@@ -680,10 +684,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "26.12.2026 13:52",
+  "kontrola": "26.12.2026 22:42",
   "vyhovuje": 33,
-  "nove": 0,
-  "zlevnene": 1,
+  "nove": 1,
+  "zlevnene": 0,
   "nejlevnejsi": 151855,
   "chyby": []
  }

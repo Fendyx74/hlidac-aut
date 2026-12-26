@@ -103,6 +103,14 @@
   "https://auto.bazos.cz/inzerat/228095101/skoda-rapid-montecarlo.php": {
    "cena": 199000,
    "videno": "2026-12-26"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/rapid/210725783": {
+   "cena": 180000,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228177037/skoda-rapid-monte-carlo-10-tsi-81-kw.php": {
+   "cena": 210000,
+   "videno": "2026-12-26"
   }
  },
  "detaily": {
@@ -219,12 +227,20 @@
    "kw": 81,
    "prevodovka": null,
    "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228177037/skoda-rapid-monte-carlo-10-tsi-81-kw.php": {
+   "popis": "Prodám Škoda rapid Auto nebourane!!! Naj 140000 km 1.0 tdi 81 KW Výborný stav technicky Servisy skoda",
+   "rok": null,
+   "km": 140000,
+   "kw": 81,
+   "prevodovka": null,
+   "videno": "2026-12-26"
   }
  },
  "souhrn": {
-  "kontrola": "26.12.2026 13:51",
-  "vyhovuje": 12,
-  "nove": 0,
+  "kontrola": "26.12.2026 22:41",
+  "vyhovuje": 13,
+  "nove": 2,
   "zlevnene": 0,
   "nejlevnejsi": 150000,
   "chyby": []

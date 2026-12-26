@@ -4706,7 +4706,7 @@
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211488687": {
    "cena": 210000,
-   "videno": "2026-12-25"
+   "videno": "2026-12-26"
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211481685": {
    "cena": 209330,
@@ -7013,7 +7013,7 @@
    "videno": "2026-12-10"
   },
   "https://www.sbazar.cz/FelcmanJosef/detail/236529523-skoda-fabia-kombi-10-tsi-led-kamera": {
-   "cena": 175000,
+   "cena": 179000,
    "videno": "2026-12-26"
   },
   "https://auto.bazos.cz/inzerat/227328562/skoda-fabia-12-tsi-81kw-dsg-style-62016.php": {
@@ -8678,7 +8678,7 @@
   },
   "https://www.sauto.cz/osobni/detail/skoda/fabia/211608650": {
    "cena": 190000,
-   "videno": "2026-12-16"
+   "videno": "2026-12-26"
   },
   "https://auto.bazos.cz/inzerat/227716618/skoda-fabia-10-tsi-70-kw-combi.php": {
    "cena": 193900,
@@ -10790,6 +10790,66 @@
   },
   "https://auto.bazos.cz/inzerat/228172024/skoda-fabia-3-combi-10tsi-70kw-koupcr1maj2021111tkm.php": {
    "cena": 219900,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228179006/fabia-iii-tsi-70-kw-cr-r18-po-1majiteli-odpocet-dph.php": {
+   "cena": 150000,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228176388/skoda-fabia-3.php": {
+   "cena": 150000,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228175285/skoda-fabia-iii-monte-carlo-10tsi-70kw102017senzory.php": {
+   "cena": 159000,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228179752/skoda-fabia-iii-combi-12-tsi-4valec.php": {
+   "cena": 165000,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228176144/skoda-fabia-3-combi-12-tsi-66-kw-vyhrsedadla-frontassist.php": {
+   "cena": 169000,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228174153/fabia-combi-iii-12tsi-66kw-top-pekna.php": {
+   "cena": 169000,
+   "videno": "2026-12-26"
+  },
+  "https://www.sbazar.cz/tomastichy3/detail/225878383-skoda-fabia-12-tsi-66kw-71-608-km": {
+   "cena": 169000,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228174433/skoda-fabia-kombi-10-tsi-led-kamera.php": {
+   "cena": 179000,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228183072/skoda-fabia-combi-10-cesky-puvod.php": {
+   "cena": 185000,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228184912/skoda-fabia-12-tsi-66-kw.php": {
+   "cena": 189900,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228184190/skoda-fabia-10-tsi-70-kw-combi.php": {
+   "cena": 189900,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228179207/skoda-fabia-3.php": {
+   "cena": 199000,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228183626/skoda-fabia-10-tsi-70-kwpark-senzory.php": {
+   "cena": 214900,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228181725/skoda-fabia-3-combi-10-tsi-70-kw-navigace-frontassistdph.php": {
+   "cena": 219000,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228175520/skoda-fabia-iii-kombi-drive-10tsi-70kwsenzorykamera.php": {
+   "cena": 228000,
    "videno": "2026-12-26"
   }
  },
@@ -16545,13 +16605,45 @@
    "kw": 81,
    "prevodovka": null,
    "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228179207/skoda-fabia-3.php": {
+   "popis": "2019, 55000km, 1.0mpi",
+   "rok": null,
+   "km": 55000,
+   "kw": null,
+   "prevodovka": null,
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228179006/fabia-iii-tsi-70-kw-cr-r18-po-1majiteli-odpocet-dph.php": {
+   "popis": "Prodám seriózním prodejem velmi zachovalý, udržovaný a pravidelně servisovaný vůz ŠKODA FABIA 1.0 TSI combi o výkonu 70KW s manuální převodovkou a z roku 2018, STK 05/2028. Najeto 188 000km - doložím servisní historií a výpisem z STK. Auto pravidelně servisováno, rozvody za 20000km, olej za 6000 km. Auto koupeno v Česku jako nové po jediném majiteli. S autem lze ihned odjet. Interiér čistý, pěkný, neponičený po nekuřákovi. Karoserie velmi solidní, bez koroze a boulí. Výbava: 6x airbag, ABS, ASR, ESP, asistent nouzového brždění, funkční klimatizace, originál rádio na SD, USB a připojením pro telefon, solidní letní pneu 185/60 R15 s originál poklicemi, isofix, palubní počítač, kožený volant, el.okna 2x, tempomat, parkovací senzory, el. zrcátka, kontrola tlaku v pneu, servo - posilovač řízení, deaktivace airbagu spolujezdce, zadní stěrač, přední mlhovky, originální koberce, centrální zamykání na dálkové ovládání, reserva. Telefonický kontakt pro více info a sjednání termínu prohlídky kdykoliv. Prohlídka možná v teplé osvětlené garáži - i v období Vánoc.",
+   "rok": null,
+   "km": 188000,
+   "kw": 70,
+   "prevodovka": "manual",
+   "videno": "2026-12-26"
+  },
+  "https://auto.bazos.cz/inzerat/228174153/fabia-combi-iii-12tsi-66kw-top-pekna.php": {
+   "popis": "Prodám hooodne pěknou fábku se super vybavou v super stavu krasna barva orig.alu kola nové pneu velké rádio digi klima funkční loketka pdc couvaci senzory tempomat multifunkční volant 2x orig. klic atd.",
+   "rok": 2015,
+   "km": null,
+   "kw": 66,
+   "prevodovka": null,
+   "videno": "2026-12-26"
+  },
+  "https://www.sbazar.cz/tomastichy3/detail/225878383-skoda-fabia-12-tsi-66kw-71-608-km": {
+   "popis": "Škoda Fabia 1.2 TSI 66kw Ambition, 2016, najeto 71 608km, výbava Ambition, Tažné zařízení, ESP, 4x airbag, Autorádio originální, hliníková kola, elektricky ovládaná a vyhřívaná zpětná zrcátka, Dálkové ovládání centrálního zamykání, elektricky ovládá přední okna, výškově nastavitelná sedadla, USB, přední a zadní mlhovky, STK do 10/2028.",
+   "rok": null,
+   "km": 71608,
+   "kw": 66,
+   "prevodovka": null,
+   "videno": "2026-12-26"
   }
  },
  "souhrn": {
-  "kontrola": "26.12.2026 13:52",
-  "vyhovuje": 1085,
-  "nove": 3,
-  "zlevnene": 2,
+  "kontrola": "26.12.2026 22:42",
+  "vyhovuje": 1078,
+  "nove": 4,
+  "zlevnene": 0,
   "nejlevnejsi": 150000,
   "chyby": []
  }
