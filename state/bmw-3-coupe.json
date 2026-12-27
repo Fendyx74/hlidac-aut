@@ -194,7 +194,7 @@
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6Igdsp.html": {
    "cena": 197135,
-   "videno": "2026-12-26"
+   "videno": "2026-12-27"
   },
   "https://auto.bazos.cz/inzerat/226978376/bmw-e92-lci-30d.php": {
    "cena": 200000,
@@ -656,10 +656,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "27.12.2026 14:02",
-  "vyhovuje": 37,
+  "kontrola": "27.12.2026 23:08",
+  "vyhovuje": 34,
   "nove": 0,
-  "zlevnene": 1,
+  "zlevnene": 0,
   "nejlevnejsi": 151302,
   "chyby": []
  }

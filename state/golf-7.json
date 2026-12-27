@@ -881,7 +881,7 @@
    "videno": "2026-12-27"
   },
   "https://www.sauto.cz/osobni/detail/volkswagen/golf/211372230": {
-   "cena": 204900,
+   "cena": 200000,
    "videno": "2026-12-27"
   },
   "https://auto.bazos.cz/inzerat/224849364/volkswagen-golf-16-tdi-85kw.php": {
@@ -1902,7 +1902,7 @@
   },
   "https://www.sauto.cz/osobni/detail/volkswagen/golf/211089948": {
    "cena": 170000,
-   "videno": "2026-12-26"
+   "videno": "2026-12-27"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IjU8L.html": {
    "cena": 169760,
@@ -2161,7 +2161,7 @@
    "videno": "2026-12-21"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IkmxF.html": {
-   "cena": 198173,
+   "cena": 202657,
    "videno": "2026-12-27"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6Ikn0X.html": {
@@ -2793,7 +2793,7 @@
    "videno": "2026-12-04"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IkTGC.html": {
-   "cena": 187742,
+   "cena": 182220,
    "videno": "2026-12-27"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IkTJA.html": {
@@ -3581,8 +3581,8 @@
    "videno": "2026-12-20"
   },
   "https://www.autobazar.eu/detail/vw-golf-12-tsi-navi-tempomat/Am8dvprEwcJ/": {
-   "cena": 200900,
-   "videno": "2026-12-19"
+   "cena": 200654,
+   "videno": "2026-12-27"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IlVdB.html": {
    "cena": 203209,
@@ -4333,7 +4333,7 @@
    "videno": "2026-12-27"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6ImAmC.html": {
-   "cena": 197687,
+   "cena": 196031,
    "videno": "2026-12-27"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-OLX_ID6IlJfv.html": {
@@ -4421,7 +4421,7 @@
    "videno": "2026-12-18"
   },
   "https://auto.bazos.cz/inzerat/227876717/vw-golf-vii-20-tdi-110kw-cup-webasto-tazne-360-bi-xen.php": {
-   "cena": 199000,
+   "cena": 195000,
    "videno": "2026-12-27"
   },
   "https://auto.bazos.cz/inzerat/227879056/volkswagen-golf-vii-r-line.php": {
@@ -4986,6 +4986,34 @@
   },
   "https://auto.bazos.cz/inzerat/228201316/golf-vii-14-tsi-allstar-2016-1maj-tazne.php": {
    "cena": 224000,
+   "videno": "2026-12-27"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IneMl.html": {
+   "cena": 154063,
+   "videno": "2026-12-27"
+  },
+  "https://auto.bazos.cz/inzerat/228216333/volkswagen-golf-7-20tdi-110kw-2019.php": {
+   "cena": 158000,
+   "videno": "2026-12-27"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IncYc.html": {
+   "cena": 192165,
+   "videno": "2026-12-27"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IneTo.html": {
+   "cena": 203761,
+   "videno": "2026-12-27"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IncPK.html": {
+   "cena": 214805,
+   "videno": "2026-12-27"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IndFR.html": {
+   "cena": 220880,
+   "videno": "2026-12-27"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IneGC.html": {
+   "cena": 225849,
    "videno": "2026-12-27"
   }
  },
@@ -5852,7 +5880,7 @@
    "km": null,
    "kw": 74,
    "prevodovka": null,
-   "videno": "2026-12-07"
+   "videno": "2026-12-27"
   },
   "https://www.sbazar.cz/a.prokop/detail/231789054-vw-golf-vii-12-tsi-77kw": {
    "popis": "Stav: Ojeté \nStav tachometru: 165000 \nRok a měsíc výroby: 03/2014 \nV provozu od: 2014 \nVIN: WVWZZZAUZEW307391 \nBarva: Bílá \nKlimatizace: automatická \nPočet dveří: 5 \nPočet míst: 5\n Palivo: benzín \nObjem motoru: 1,2 \nVýkon: 77KW \nPřevodovka: manuální \nServisní knížka: ano \nZemě původu: Německo \nSTK do: dovozová \nZáruka: Garantujeme počet najetých kilometrů a původ vozidla. \nProhlídka: při prohlídce můžete využít naše servisní zázemí.",
@@ -9328,10 +9356,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "27.12.2026 14:03",
-  "vyhovuje": 511,
-  "nove": 8,
-  "zlevnene": 2,
+  "kontrola": "27.12.2026 23:09",
+  "vyhovuje": 514,
+  "nove": 7,
+  "zlevnene": 4,
   "nejlevnejsi": 150000,
   "chyby": []
  }

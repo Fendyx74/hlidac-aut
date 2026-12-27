@@ -875,6 +875,14 @@
   "https://www.sauto.cz/osobni/detail/skoda/scala/211110459": {
    "cena": 170000,
    "videno": "2026-12-27"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/scala/211656671": {
+   "cena": 200000,
+   "videno": "2026-12-27"
+  },
+  "https://www.sauto.cz/osobni/detail/skoda/scala/211656668": {
+   "cena": 210000,
+   "videno": "2026-12-27"
   }
  },
  "detaily": {
@@ -1712,9 +1720,9 @@
   }
  },
  "souhrn": {
-  "kontrola": "27.12.2026 14:01",
-  "vyhovuje": 98,
-  "nove": 1,
+  "kontrola": "27.12.2026 23:07",
+  "vyhovuje": 99,
+  "nove": 2,
   "zlevnene": 0,
   "nejlevnejsi": 162000,
   "chyby": []
