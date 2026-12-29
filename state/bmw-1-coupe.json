@@ -5,7 +5,7 @@
    "videno": "2026-12-13"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IcEKn.html": {
-   "cena": 162899,
+   "cena": 163312,
    "videno": "2026-12-29"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IhG3W.html": {
@@ -65,7 +65,7 @@
    "videno": "2026-12-15"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Ikzke.html": {
-   "cena": 160138,
+   "cena": 160544,
    "videno": "2026-12-29"
   },
   "https://auto.bazos.cz/inzerat/227231707/bmw-rada-1-coupe-120d-zimni-a-letni-sada-kol-servis.php": {
@@ -73,7 +73,7 @@
    "videno": "2026-12-07"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IlGBv.html": {
-   "cena": 164555,
+   "cena": 164972,
    "videno": "2026-12-29"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IllFG.html": {
@@ -85,19 +85,19 @@
    "videno": "2026-12-13"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6IlqYy.html": {
-   "cena": 201553,
+   "cena": 202063,
    "videno": "2026-12-29"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IlPvY.html": {
-   "cena": 165107,
+   "cena": 165526,
    "videno": "2026-12-29"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Im3jr.html": {
-   "cena": 171182,
+   "cena": 171616,
    "videno": "2026-12-29"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6Im5pp.html": {
-   "cena": 159585,
+   "cena": 159990,
    "videno": "2026-12-29"
   },
   "https://auto.bazos.cz/inzerat/227593696/bmw-e82-123d-coupe.php": {
@@ -109,12 +109,12 @@
    "videno": "2026-12-13"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6Im8N5.html": {
-   "cena": 157377,
-   "videno": "2026-12-27"
+   "cena": 157776,
+   "videno": "2026-12-29"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6ImlnY.html": {
-   "cena": 157377,
-   "videno": "2026-12-27"
+   "cena": 157776,
+   "videno": "2026-12-29"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6ImIhw.html": {
    "cena": 157108,
@@ -208,11 +208,11 @@
   }
  },
  "souhrn": {
-  "kontrola": "29.12.2026 02:47",
-  "vyhovuje": 10,
+  "kontrola": "29.12.2026 15:55",
+  "vyhovuje": 12,
   "nove": 0,
-  "zlevnene": 1,
-  "nejlevnejsi": 159585,
+  "zlevnene": 0,
+  "nejlevnejsi": 157776,
   "chyby": []
  }
 }
