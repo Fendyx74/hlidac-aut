@@ -371,6 +371,10 @@
   "https://www.sauto.cz/osobni/detail/bmw/rada-3/211661918": {
    "cena": 230000,
    "videno": "2026-12-29"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-OLX_ID6Inmuw.html": {
+   "cena": 152240,
+   "videno": "2026-12-29"
   }
  },
  "detaily": {
@@ -672,10 +676,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "29.12.2026 15:55",
-  "vyhovuje": 38,
-  "nove": 2,
-  "zlevnene": 1,
+  "kontrola": "30.12.2026 00:28",
+  "vyhovuje": 37,
+  "nove": 1,
+  "zlevnene": 0,
   "nejlevnejsi": 150579,
   "chyby": []
  }

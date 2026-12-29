@@ -851,6 +851,10 @@
   "https://www.autobazar.eu/detail/skoda-scala-10-tsi-ambition-85kw116hp-m6/AeDFZ7eQkGc/": {
    "cena": 218450,
    "videno": "2026-12-29"
+  },
+  "https://auto.bazos.cz/inzerat/228301891/skoda-scala-15tsi-110kw-rv52021-odpocet-dph.php": {
+   "cena": 211750,
+   "videno": "2026-12-29"
   }
  },
  "detaily": {
@@ -1640,10 +1644,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "29.12.2026 15:54",
-  "vyhovuje": 102,
-  "nove": 2,
-  "zlevnene": 1,
+  "kontrola": "30.12.2026 00:27",
+  "vyhovuje": 101,
+  "nove": 1,
+  "zlevnene": 0,
   "nejlevnejsi": 162000,
   "chyby": []
  }
