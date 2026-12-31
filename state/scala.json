@@ -823,6 +823,14 @@
   "https://auto.bazos.cz/inzerat/228314793/skoda-scala-10-tsi-dph-1maj-puvod-cr.php": {
    "cena": 219800,
    "videno": "2026-12-31"
+  },
+  "https://auto.bazos.cz/inzerat/228362116/skoda-scala-16-tdi-85-kw-022020-1-majitel-cz-puvod.php": {
+   "cena": 185000,
+   "videno": "2026-12-31"
+  },
+  "https://www.autobazar.eu/detail/skoda-scala-16-tdiambition-tempomat/AmtnrOILfbN/": {
+   "cena": 220500,
+   "videno": "2026-12-31"
   }
  },
  "detaily": {
@@ -1561,13 +1569,21 @@
    "kw": null,
    "prevodovka": null,
    "videno": "2026-12-31"
+  },
+  "https://auto.bazos.cz/inzerat/228362116/skoda-scala-16-tdi-85-kw-022020-1-majitel-cz-puvod.php": {
+   "popis": "Prodám Škodu Scala s úsporným a svižným motorem 1.6 TDI o výkonu 85 kW v kombinaci s manuální převodovkou. Vůz byl zakoupen nový v České republice. Během záruční doby servisován v autorizovaném servisu Škoda AutoBarth. Auto je v dobrém technickém stavu, vše plně funkční. Podvozek je pevný, bez nežádoucích vůlí. Motor má svižný chod a vyznačuje se nízkou spotřebou. Klimatizace plně funkční. Důležité servisní informace: * Rozvody měněny při 208 000 km * STK platná do 02/2028 * Servis během záruky v autorizovaném servisu Škoda AutoBarth Základní údaje: * Do provozu: 02/2020 * Motor: 1.6 TDI * Výkon: 85 kW * Převodovka: manuální * Nájezd: 274 000 km * Barva: Bílá Candy * Původ: Česká republika * Majitelé: 1 * Počet klíčů: 2 Výbava: * Litá kola * Tempomat * Centrální zamykání * Přední mlhová světla * Dynamické směrové ukazatele * Zadní LED světla * Přední LED denní svícení * Asistent rozjezdu do kopce * Lane Assist * Zadní parkovací senzory * Funkční klimatizace Vůz je plně funkční a připravený k provozu. Rád poskytnu další informace po telefonu. Prohlídka a zkušební jízda samozřejmostí.",
+   "rok": 2020,
+   "km": 274000,
+   "kw": 85,
+   "prevodovka": "manual",
+   "videno": "2026-12-31"
   }
  },
  "souhrn": {
-  "kontrola": "31.12.2026 15:20",
-  "vyhovuje": 99,
-  "nove": 0,
-  "zlevnene": 2,
+  "kontrola": "01.01.2027 00:28",
+  "vyhovuje": 100,
+  "nove": 1,
+  "zlevnene": 0,
   "nejlevnejsi": 162000,
   "chyby": []
  }

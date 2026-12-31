@@ -205,8 +205,8 @@
    "videno": "2026-12-07"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-OLX_ID6IlmEU.html": {
-   "cena": 154448,
-   "videno": "2026-12-30"
+   "cena": 154252,
+   "videno": "2026-12-31"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IbiOP.html": {
    "cena": 151497,
@@ -297,8 +297,8 @@
    "videno": "2026-12-29"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-OLX_ID6Ilmn5.html": {
-   "cena": 165474,
-   "videno": "2026-12-30"
+   "cena": 165264,
+   "videno": "2026-12-31"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-OLX_ID6IlwON.html": {
    "cena": 164880,
@@ -313,8 +313,8 @@
    "videno": "2026-12-17"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-OLX_ID6ImGyb.html": {
-   "cena": 192508,
-   "videno": "2026-12-30"
+   "cena": 192264,
+   "videno": "2026-12-31"
   },
   "https://www.sauto.cz/osobni/detail/bmw/rada-3/211629515": {
    "cena": 209000,
@@ -357,12 +357,12 @@
    "videno": "2026-12-31"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-OLX_ID6Inmuw.html": {
-   "cena": 151690,
-   "videno": "2026-12-30"
+   "cena": 151497,
+   "videno": "2026-12-31"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-OLX_ID6InqAL.html": {
-   "cena": 187544,
-   "videno": "2026-12-30"
+   "cena": 187306,
+   "videno": "2026-12-31"
   }
  },
  "detaily": {
@@ -656,10 +656,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "31.12.2026 15:21",
-  "vyhovuje": 29,
+  "kontrola": "01.01.2027 00:28",
+  "vyhovuje": 34,
   "nove": 0,
-  "zlevnene": 12,
+  "zlevnene": 5,
   "nejlevnejsi": 151497,
   "chyby": []
  }

@@ -285,8 +285,8 @@
    "videno": "2026-12-13"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-OLX_ID6Im3o7.html": {
-   "cena": 165474,
-   "videno": "2026-12-30"
+   "cena": 165264,
+   "videno": "2026-12-31"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-OLX_ID6ImkpN.html": {
    "cena": 162515,
@@ -349,8 +349,8 @@
    "videno": "2026-12-27"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-OLX_ID6InbkT.html": {
-   "cena": 215124,
-   "videno": "2026-12-30"
+   "cena": 214851,
+   "videno": "2026-12-31"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-ID6I41mP.html": {
    "cena": 186755,
@@ -365,8 +365,8 @@
    "videno": "2026-12-30"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-OLX_ID6Inq7Y.html": {
-   "cena": 154442,
-   "videno": "2026-12-30"
+   "cena": 154246,
+   "videno": "2026-12-31"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-ID6InqCQ.html": {
    "cena": 197773,
@@ -374,6 +374,10 @@
   },
   "https://auto.bazos.cz/inzerat/228360557/audi-tt-coupe-20-147-kw-2008.php": {
    "cena": 189700,
+   "videno": "2026-12-31"
+  },
+  "https://www.autobazar.eu/detail/audi-tt-coupe-20-147-kw-2008-aj-na-splatky-protiucet/AmPzwyvgVoJ/": {
+   "cena": 191100,
    "videno": "2026-12-31"
   }
  },
@@ -668,10 +672,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "31.12.2026 15:22",
-  "vyhovuje": 33,
+  "kontrola": "01.01.2027 00:29",
+  "vyhovuje": 37,
   "nove": 1,
-  "zlevnene": 8,
+  "zlevnene": 3,
   "nejlevnejsi": 150000,
   "chyby": []
  }

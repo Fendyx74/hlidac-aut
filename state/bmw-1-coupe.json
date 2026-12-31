@@ -25,8 +25,8 @@
    "videno": "2026-12-06"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6IhOh0.html": {
-   "cena": 176470,
-   "videno": "2026-12-22"
+   "cena": 175737,
+   "videno": "2026-12-31"
   },
   "https://auto.bazos.cz/inzerat/226245197/bmw-120d-coupe.php": {
    "cena": 195000,
@@ -109,12 +109,12 @@
    "videno": "2026-12-13"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6Im8N5.html": {
-   "cena": 157206,
-   "videno": "2026-12-30"
+   "cena": 157006,
+   "videno": "2026-12-31"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-OLX_ID6ImlnY.html": {
-   "cena": 157206,
-   "videno": "2026-12-30"
+   "cena": 157006,
+   "videno": "2026-12-31"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-1-ID6ImIhw.html": {
    "cena": 157108,
@@ -208,11 +208,11 @@
   }
  },
  "souhrn": {
-  "kontrola": "31.12.2026 15:21",
-  "vyhovuje": 11,
+  "kontrola": "01.01.2027 00:28",
+  "vyhovuje": 13,
   "nove": 0,
-  "zlevnene": 7,
-  "nejlevnejsi": 159210,
+  "zlevnene": 3,
+  "nejlevnejsi": 157006,
   "chyby": []
  }
 }
