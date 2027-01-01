@@ -1345,8 +1345,8 @@
    "videno": "2026-12-15"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IjW3q.html": {
-   "cena": 180588,
-   "videno": "2026-12-15"
+   "cena": 181246,
+   "videno": "2027-01-01"
   },
   "https://www.sbazar.cz/info4142/detail/235861926-volkswagen-golf-vii-14-tsi-103kw-2014-xenony": {
    "cena": 199000,
@@ -1614,7 +1614,7 @@
   },
   "https://www.sauto.cz/osobni/detail/volkswagen/golf/211089948": {
    "cena": 170000,
-   "videno": "2026-12-31"
+   "videno": "2027-01-01"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IjU8L.html": {
    "cena": 169760,
@@ -2001,8 +2001,8 @@
    "videno": "2026-12-18"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IkjjJ.html": {
-   "cena": 220874,
-   "videno": "2026-12-20"
+   "cena": 220354,
+   "videno": "2027-01-01"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6Ij6BX.html": {
    "cena": 218156,
@@ -2837,7 +2837,7 @@
    "videno": "2027-01-01"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IlFuQ.html": {
-   "cena": 190060,
+   "cena": 186755,
    "videno": "2027-01-01"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6IlFTe.html": {
@@ -4717,7 +4717,7 @@
    "videno": "2027-01-01"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6InbFz.html": {
-   "cena": 228623,
+   "cena": 221737,
    "videno": "2027-01-01"
   },
   "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6InnMq.html": {
@@ -4874,6 +4874,10 @@
   },
   "https://www.sbazar.cz/synkova5/detail/237199150-volkswagen-golf-75-r": {
    "cena": null,
+   "videno": "2027-01-01"
+  },
+  "https://www.otomoto.pl/osobowe/oferta/volkswagen-golf-ID6InuyE.html": {
+   "cena": 203282,
    "videno": "2027-01-01"
   }
  },
@@ -9205,13 +9209,21 @@
    "kw": 221,
    "prevodovka": null,
    "videno": "2027-01-01"
+  },
+  "https://auto.bazos.cz/inzerat/228394335/golf-mk3-gti-tdi-clima-temp-20jahre-jubi.php": {
+   "popis": "Nabízím Golfa mk3, EDICE 20JUBI - GTI TDi , v top stavu, 110Ps, absolutně bez rzi, ošetřeny komplet spodek, nápravy v komaxu, nic mu nechybí, jede perfektně. Original Jubi 20 - bíle budíky, climatrinic, tempomat, 4x el. okna, el. Zrcátka, loketka, hudba,  original VW/Nokia Digital Sound Processor a basový modul VW/Nokia v kufru, central, kůže na volantu, řadičce a ručce, alu  R16 OZ Racing MSW, úplně nový štelovak D2 Racing - serie Circuit (50tis). K autu mimo jiné hromada certifikátu a doklady od všeho.",
+   "rok": null,
+   "km": null,
+   "kw": null,
+   "prevodovka": null,
+   "videno": "2027-01-01"
   }
  },
  "souhrn": {
-  "kontrola": "01.01.2027 15:53",
-  "vyhovuje": 514,
-  "nove": 7,
-  "zlevnene": 4,
+  "kontrola": "02.01.2027 00:31",
+  "vyhovuje": 513,
+  "nove": 1,
+  "zlevnene": 3,
   "nejlevnejsi": 150000,
   "chyby": []
  }

@@ -847,6 +847,10 @@
   "https://www.sauto.cz/osobni/detail/skoda/scala/211670840": {
    "cena": 214993,
    "videno": "2027-01-01"
+  },
+  "https://auto.bazos.cz/inzerat/228389665/skoda-scala.php": {
+   "cena": null,
+   "videno": "2027-01-01"
   }
  },
  "detaily": {
@@ -1601,12 +1605,20 @@
    "kw": 70,
    "prevodovka": "manual",
    "videno": "2027-01-01"
+  },
+  "https://auto.bazos.cz/inzerat/228389665/skoda-scala.php": {
+   "popis": "Kúpim funkčný DPF filter na Škoda Scala 1, 6 85kw rok výroby 2020",
+   "rok": 2020,
+   "km": null,
+   "kw": 85,
+   "prevodovka": null,
+   "videno": "2027-01-01"
   }
  },
  "souhrn": {
-  "kontrola": "01.01.2027 15:51",
-  "vyhovuje": 98,
-  "nove": 3,
+  "kontrola": "02.01.2027 00:29",
+  "vyhovuje": 97,
+  "nove": 1,
   "zlevnene": 0,
   "nejlevnejsi": 162000,
   "chyby": []

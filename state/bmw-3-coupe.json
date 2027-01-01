@@ -173,8 +173,8 @@
    "videno": "2027-01-01"
   },
   "https://auto.bazos.cz/inzerat/227062387/e46-328ci.php": {
-   "cena": 200000,
-   "videno": "2026-12-27"
+   "cena": 170000,
+   "videno": "2027-01-01"
   },
   "https://www.otomoto.pl/osobowe/oferta/bmw-seria-3-ID6IkSTJ.html": {
    "cena": 182226,
@@ -484,7 +484,7 @@
    "km": 307000,
    "kw": null,
    "prevodovka": null,
-   "videno": "2026-12-27"
+   "videno": "2027-01-01"
   },
   "https://auto.bazos.cz/inzerat/227192350/bmw-330d-e92-coupe-180-kw-n57-top-stav-bohata-vybava.php": {
    "popis": "BMW 330d E92 Coupé 180 kW N57 – TOP STAV, BOHATÁ VÝBAVA! Prodám krásné BMW 330d Coupé E92, rok výroby 12/2009, s výkonným a úsporným motorem 3.0d N57 o výkonu 180 kW a automatickou převodovkou. Jedná se o přechodový model před faceliftem. Nájezd: 240 000 km – originální kilometráž! Vozidlo má servisní knížku a platnou STK. MOTOR A TECHNICKÝ STAV: * Všechny emisní systémy jsou zachovány a na svém místě * Originální DPF filtr * EGR ventil * Žádné odstraněné ani deaktivované emisní komponenty * Vozidlo nikdy nebylo čipované ani upravované – vše v originálním softwaru NADSTANDARDNÍ VÝBAVA: * Elektrická sportovní sedadla s pamětí * Sportovní sedadla s nastavitelnými bočnicemi * Kožený interiér ve velmi krásném stavu * M sportovní volant * Černá stropnice * Xenonové světlomety + ostřikovače * Elektricky sklopná zpětná zrcátka * Čelní sklo Climate Comfort (S358A) * Zadní elektrická sluneční roletka * Přední a zadní parkovací senzory PDC * Automatická klimatizace * Tempomat * Multimediální systém CIC * Prémiový audiosystém Logic 7 * Dekorativní lišty Piano Black * A mnoho dalšího! STAV VOZU: BMW je ve velmi pěkném a zachovalém stavu. Obzvlášť interiér si zaslouží pochvalu – kožená sedadla, volant i ostatní části interiéru jsou ve výborném stavu. Vůz působí velmi zachovale a rozhodně neodpovídá svému nájezdu. Silný šestiválcový diesel N57 v kombinaci s automatickou převodovkou nabízí skvělý jízdní komfort, výkon a zároveň rozumnou spotřebu. Cena: 180 000 Kč Vážnému zájemci rád poskytnu více informací. Prohlídka a zkušební jízda možná po domluvě. Pouze vážní zájemci.",
@@ -664,10 +664,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "01.01.2027 15:52",
-  "vyhovuje": 28,
+  "kontrola": "02.01.2027 00:30",
+  "vyhovuje": 29,
   "nove": 0,
-  "zlevnene": 0,
+  "zlevnene": 1,
   "nejlevnejsi": 151497,
   "chyby": []
  }

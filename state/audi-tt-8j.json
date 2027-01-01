@@ -361,8 +361,8 @@
    "videno": "2027-01-01"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-OLX_ID6InkSW.html": {
-   "cena": 184786,
-   "videno": "2026-12-30"
+   "cena": 184551,
+   "videno": "2027-01-01"
   },
   "https://www.otomoto.pl/osobowe/oferta/audi-tt-OLX_ID6Inq7Y.html": {
    "cena": 154246,
@@ -672,10 +672,10 @@
   }
  },
  "souhrn": {
-  "kontrola": "01.01.2027 15:53",
-  "vyhovuje": 34,
+  "kontrola": "02.01.2027 00:31",
+  "vyhovuje": 35,
   "nove": 0,
-  "zlevnene": 0,
+  "zlevnene": 1,
   "nejlevnejsi": 150000,
   "chyby": []
  }
